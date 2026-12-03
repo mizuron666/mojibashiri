@@ -57,8 +57,8 @@
 </head>
 <body>
 <section id="home" class="on"><button type="button" id="settingsBtn" aria-label="操作設定">⚙</button><div class="logo">文字走り</div><svg width="120" height="105" viewBox="0 0 120 105"><g transform="translate(60 47) rotate(12)"><path d="M-13 17L-30 30L-42 34M13 17L30 26L37 43" stroke="#5ce5c5" stroke-width="10" stroke-linecap="round" fill="none"/><rect x="-24" y="-30" width="48" height="49" rx="10" fill="#5ce5c5" stroke="#bafff3" stroke-width="2"/><rect x="2" y="-18" width="6" height="12" rx="2" fill="#071522"/><rect x="13" y="-18" width="6" height="12" rx="2" fill="#071522"/><path d="M-24 -5L-36 9M24 -4L35 -15" stroke="#5ce5c5" stroke-width="7" stroke-linecap="round"/></g></svg><form id="entry" class="wide">「<input id="letter" aria-label="走る文字" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" value="じ" placeholder="あ">」<button id="goBtn" type="submit" style="font-size:20px">走る</button></form><div id="error"></div><noscript><p style="font-size:12px">このプレビューではゲームを実行できません。JavaScript対応ブラウザで開いてください。</p></noscript><small style="font-size:11px;text-align:center;line-height:1.6;max-width:320px">現在の対応文字<br>ひらがな・カタカナ・アルファベット（大文字・小文字）<br>数字：0〜9 ／ 記号：※<br>漢字は現在未対応です。</small><button class="wide" id="rankBtn">ランキング</button><button class="wide" id="updateBtn">アプデ情報</button></section>
-<section id="mode"><div id="chosen" style="font-size:100px"></div><button class="wide" data-mode="normal">ブースト無し</button><button class="wide" data-mode="boost">ブースト有り</button><button data-home>戻る</button></section>
-<section id="rank"><h2>ランキング</h2><small>端末内の自己ベスト（世界ランキング未接続）</small><div id="records"></div><button id="rankBack">戻る</button></section><section id="update"><h2>アプデ情報</h2><p>Ver.0.0.36<br>反転操作をタップ・スワイプ・ボタンから選択<br>操作ボタンの配置・サイズ・透明度を保存<br>同時タッチと連続入力に対応</p><p>Ver.0.0.35<br>クリア結果・自己ベストとの差を表示<br>NEW RECORD演出・即時リトライ<br>走破率70％の通知・ゴール強調</p><p>Ver.0.0.34a<br>文字入力・モード選択・走行モーション<br>クルン2回・ミニジャンプブースト<br>数字0〜9追加・漢字の受付停止</p><button data-home>戻る</button></section>
+<section id="mode"><div id="chosen" style="font-size:100px"></div><button class="wide" data-mode="normal">ブースト無し</button><button class="wide" data-mode="boost">ブースト有り</button><small id="terrainStatus" role="status" hidden></small><button data-home>戻る</button></section>
+<section id="rank"><h2>ランキング</h2><small>端末内の自己ベスト（世界ランキング未接続）</small><div id="records"></div><button id="rankBack">戻る</button></section><section id="update"><h2>アプデ情報</h2><p>Ver.0.0.37<br>全240文字に共通の事前生成地形を使用<br>固定ステップ計測と操作履歴の記録<br>従来の自己ベストを旧記録として表示</p><p>Ver.0.0.36<br>反転操作をタップ・スワイプ・ボタンから選択<br>操作ボタンの配置・サイズ・透明度を保存<br>同時タッチと連続入力に対応</p><p>Ver.0.0.35<br>クリア結果・自己ベストとの差を表示<br>NEW RECORD演出・即時リトライ<br>走破率70％の通知・ゴール強調</p><p>Ver.0.0.34a<br>文字入力・モード選択・走行モーション<br>クルン2回・ミニジャンプブースト<br>数字0〜9追加・漢字の受付停止</p><button data-home>戻る</button></section>
 <section id="game"><canvas id="cv"></canvas><div id="hud"><small id="stage"></small><div id="time">0.0000</div><div id="pct">0.0%</div><small id="status"></small><div id="ready" role="status" hidden>70% 達成 / ゴール可能</div></div><div id="tools"><button id="retry">リトライ</button><button data-home>ロビー</button></div><button id="start">START</button><div id="gameControls" class="control-layer">
     <button type="button" class="act" data-k="turn" aria-label="反転">反転</button>
     <button type="button" class="act" data-k="jump" aria-label="ジャンプ">JUMP</button>
@@ -128,8 +128,31 @@
 <script>
 window.addEventListener("error",function(e){var el=document.getElementById("error");if(el)el.textContent="動作エラー: "+e.message;});
 const $=id=>document.getElementById(id),cv=$('cv'),g=cv.getContext('2d'),V=(x,y)=>({x,y}),add=(a,b)=>V(a.x+b.x,a.y+b.y),sub=(a,b)=>V(a.x-b.x,a.y-b.y),mul=(a,k)=>V(a.x*k,a.y*k),dot=(a,b)=>a.x*b.x+a.y*b.y,L=a=>Math.hypot(a.x,a.y),unit=a=>mul(a,1/(L(a)||1)),clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
-const R=12,G=950,SPEED=310,RANGE=155,N=1000;let page='home',letter='',mode='boost',loops=[],total=0,mask,glyph,startI,goalI,start,goal;let s,i,p,v,n,dir,ground,jumps,twirls,time,run=false,ready=false,prev,launch,cam,boost,spinAt,jumpAt,notice,noticeUntil,acc=0,roll=0,twist=0,stride=0,best=Infinity;let records={};try{records=JSON.parse(localStorage.getItem('moji033')||'{}')}catch{}
+const R=12,G=950,SPEED=310,RANGE=155,N=1000;let page='home',letter='',mode='boost',loops=[],total=0,mask,glyph,startI,goalI,start,goal;let s,i,p,v,n,dir,ground,jumps,twirls,time,run=false,ready=false,prev,launch,cam,boost,spinAt,jumpAt,notice,noticeUntil,roll=0,twist=0,stride=0,best=Infinity;
+const GAME_VERSION = '0.0.37';
+const TERRAIN_VERSION = 'noto-jp-bold-v1';
+const TIMING_VERSION = 'fixed-240-v1';
+const TICK_RATE = 240, STEP = 1/TICK_RATE, MAX_TICKS_PER_FRAME = 48;
+const RECORD_KEY = 'mojibashiri-competition-v1';
+const legacyRecords = readStorage('moji033') || {};
+const savedRecords = readStorage(RECORD_KEY);
+const recordBook = {best:savedRecords?.best || {}, last:savedRecords?.last || null};
+let terrainRequest = 0, loadedLetter = '';
+let raceStart = 0, runTick = 0, pendingInputs = [], inputHistory = [], lateInputs = 0, pendingIndex = 0;
+
+function readStorage(key) {
+  try { return JSON.parse(localStorage.getItem(key)); } catch { return null; }
+}
+
+function recordKey() {
+  return [TERRAIN_VERSION,TIMING_VERSION,letter,mode].join('|');
+}
+
 function show(id) {
+  if (page === 'mode' && id !== 'mode') {
+    terrainRequest++;
+    $('terrainStatus').hidden = true;
+  }
   page = id;
   run = false;
   document.querySelectorAll('section').forEach(e => e.classList.toggle('on', e.id === id));
@@ -164,9 +187,24 @@ entry.addEventListener('submit', event => {
   show('mode');
 });
 let rankReturn = 'home';
+
 function showRanking(from) {
   rankReturn = from;
-  $('records').textContent=Object.entries(records).sort((a,b)=>a[0].localeCompare(b[0])).map(([k,t])=>k.replace('|boost',' / 有り').replace('|normal',' / 無し')+'　'+t.toFixed(4)).join('\n')||'記録なし';show('rank');
+  const label = mode => mode === 'boost' ? '有り' : '無し';
+  const current = Object.values(recordBook.best)
+    .filter(record => record.terrainVersion === TERRAIN_VERSION && record.timingVersion === TIMING_VERSION)
+    .sort((a,b) => a.letter.localeCompare(b.letter) || a.mode.localeCompare(b.mode))
+    .map(record => record.letter + ' / ' + label(record.mode) + '　' + record.clearTime.toFixed(4));
+  const old = Object.entries(legacyRecords)
+    .filter(([,value]) => Number.isFinite(value))
+    .sort(([a],[b]) => a.localeCompare(b))
+    .map(([key,value]) => {
+      const [character,mode] = key.split('|');
+      return character + ' / ' + label(mode) + '　' + value.toFixed(4);
+    });
+  $('records').textContent = ['現行地形', ...(current.length ? current : ['記録なし']),
+    ...(old.length ? ['', '旧記録（Ver.0.0.36以前）', ...old] : [])].join('\n');
+  show('rank');
 }
 $('rankBtn').onclick = () => showRanking('home');
 $('resultRank').onclick = () => showRanking('result');
@@ -174,10 +212,73 @@ $('rankBack').onclick = () => {
   show(rankReturn);
   $(rankReturn === 'result' ? 'resultRank' : 'rankBtn').focus();
 };
-$('updateBtn').onclick=()=>show('update');document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;try{generate(letter);show('game');reset()}catch(e){show('home');$('error').textContent='地形を生成できませんでした。別の文字を入力してください。'}});
-function generate(ch){glyph=document.createElement('canvas');glyph.width=glyph.height=N;let gg=glyph.getContext('2d',{willReadFrequently:true});gg.font='bold 900px "Hiragino Sans","Noto Sans CJK JP","Yu Gothic",sans-serif';gg.textAlign='center';gg.textBaseline='middle';gg.fillStyle='#dce6ed';gg.fillText(ch,500,500,920);let rgba=gg.getImageData(0,0,N,N).data;mask=new Uint8Array(N*N);let out=new Uint8Array(N*N),queue=new Int32Array(N*N);for(let k=0;k<mask.length;k++)mask[k]=rgba[k*4+3]>100?1:0;let head=0,tail=0;function push(x,y){if(x<0||x>=N||y<0||y>=N)return;let k=y*N+x;if(mask[k]||out[k])return;out[k]=1;queue[tail++]=k}push(0,0);while(head<tail){let k=queue[head++],x=k%N,y=k/N|0;push(x-1,y);push(x+1,y);push(x,y-1);push(x,y+1)}let raw=[],map=new Map();function outside(x,y){return x<0||x>=N||y<0||y>=N||out[y*N+x]}function edge(x,y,a,b){let k=raw.length;raw.push([x,y,a,b]);let key=x+','+y;if(!map.has(key))map.set(key,[]);map.get(key).push(k)}for(let y=0;y<N;y++)for(let x=0;x<N;x++)if(mask[y*N+x]){if(outside(x,y-1))edge(x,y,x+1,y);if(outside(x+1,y))edge(x+1,y,x+1,y+1);if(outside(x,y+1))edge(x+1,y+1,x,y+1);if(outside(x-1,y))edge(x,y+1,x,y)}let used=new Uint8Array(raw.length),paths=[];for(let k=0;k<raw.length;k++)if(!used[k]){let a=[],j=k;while(j!==undefined&&!used[j]){used[j]=1;let e=raw[j];a.push(V(e[0],e[1]));j=(map.get(e[2]+','+e[3])||[]).find(k=>!used[k])}if(a.length>60)paths.push(a)}paths.sort((a,b)=>b.length-a.length);if(!paths.length)throw Error('empty');loops=paths.map(a=>{let c=V(a.reduce((s,p)=>s+p.x,0)/a.length,a.reduce((s,p)=>s+p.y,0)/a.length),p=a.filter((_,i)=>i%7===0);p=p.map((v,i)=>mul(add(add(p[(i+p.length-1)%p.length],mul(v,2)),p[(i+1)%p.length]),.25));let edges=[],length=0;for(let i=0;i<p.length;i++){let a=p[i],b=p[(i+1)%p.length],l=L(sub(b,a));if(l<.01)continue;let t=unit(sub(b,a));edges.push({a,t,n:V(t.y,-t.x),s:length,l});length+=l}return{c,edges,length,visited:new Uint8Array(Math.ceil(length/4))}});total=loops.reduce((a,b)=>a+b.length,0);startI=0;goalI=loops.reduce((a,b,j)=>loops[a].c.y<b.c.y?a:j,0);start=loops[startI].edges.reduce((a,b)=>a.a.y>b.a.y?a:b).s;goal=loops[goalI].edges.reduce((a,b)=>a.a.y<b.a.y?a:b).s}
+
+$('updateBtn').onclick = () => show('update');
+document.querySelectorAll('[data-mode]').forEach(button => {
+  button.onclick = () => selectMode(button.dataset.mode);
+});
+
+async function selectMode(selectedMode) {
+  const request = ++terrainRequest;
+  const character = letter;
+  const status = $('terrainStatus');
+  try {
+    if (character !== loadedLetter) {
+      status.textContent = '地形を読み込み中…';
+      status.hidden = false;
+      const path = './terrain/' + TERRAIN_VERSION + '/' + character.codePointAt(0).toString(16) + '.bin';
+      const response = await fetch(path);
+      if (!response.ok) throw Error('Terrain HTTP ' + response.status);
+      const data = await response.arrayBuffer();
+      if (request !== terrainRequest || page !== 'mode') return;
+      const terrain = decodeTerrain(data);
+      ({glyph,mask,loops,total,startI,goalI,start,goal} = terrain);
+      loadedLetter = character;
+    }
+    mode = selectedMode;
+    show('game');
+    reset();
+  } catch {
+    if (request !== terrainRequest || page !== 'mode') return;
+    status.textContent = '地形を読み込めませんでした。通信を確認してもう一度お試しください。';
+  }
+}
+
+function decodeTerrain(buffer) {
+  const data = new DataView(buffer);
+  let offset = 0;
+  const uint = () => { const value = data.getUint32(offset,true); offset += 4; return value; };
+  const double = () => { const value = data.getFloat64(offset,true); offset += 8; return value; };
+  if (uint() !== 0x31544a4d) throw Error('Terrain format');
+  const rowRunCount = uint(), loopCount = uint();
+  const startI = uint(), goalI = uint(), start = double(), goal = double(), total = double();
+  const loops = [];
+  for (let j=0; j<loopCount; j++) {
+    const c = V(double(),double()), length = double();
+    const visited = new Uint8Array(uint());
+    const edgeCount = uint(), edges = [];
+    for (let k=0; k<edgeCount; k++) {
+      const a = V(double(),double()), t = V(double(),double()), n = V(double(),double());
+      edges.push({a,t,n,s:double(),l:double()});
+    }
+    loops.push({c,length,edges,visited});
+  }
+  const glyph = document.createElement('canvas');
+  glyph.width = glyph.height = N;
+  const context = glyph.getContext('2d');
+  const mask = new Uint8Array(N*N);
+  context.fillStyle = '#dce6ed';
+  for (let k=0; k<rowRunCount; k++) {
+    const packed = uint();
+    const y = packed >>> 20, first = (packed >>> 10) & 1023, end = packed & 1023;
+    mask.fill(1,y*N+first,y*N+end);
+    context.fillRect(first,y,end-first,1);
+  }
+  if (offset !== buffer.byteLength || !loops[startI] || !loops[goalI]) throw Error('Incomplete terrain');
+  return {glyph,mask,loops,total,startI,goalI,start,goal};
+}
 function wrap(s,i){let l=loops[i].length;return(s%l+l)%l}function diff(a,b,i){let l=loops[i].length,d=b-a;return Math.abs(d)>l/2?d-Math.sign(d)*l:d}function surf(s,i){s=wrap(s,i);let es=loops[i].edges,a=0,b=es.length-1;while(a<b){let m=(a+b)>>1;if(es[m].s+es[m].l<=s)a=m+1;else b=m}let e=es[a];return{p:add(e.a,mul(e.t,s-e.s)),t:e.t,n:e.n,s,i}}function near(p){let best=null,bd=Infinity;loops.forEach((o,i)=>{for(let e of o.edges){let u=clamp(dot(sub(p,e.a),e.t),0,e.l),q=add(e.a,mul(e.t,u)),d=dot(sub(p,q),sub(p,q));if(d<bd){bd=d;best={p:q,t:e.t,n:e.n,s:wrap(e.s+u,i),i}}}});best.d=Math.sqrt(bd);return best}function idx(s,i){let o=loops[i];return Math.min(o.visited.length-1,Math.floor(wrap(s,i)/o.length*o.visited.length))}function mark(a,b,i){let d=diff(a,b,i),k=Math.max(1,Math.ceil(Math.abs(d)/2));for(let j=0;j<=k;j++)loops[i].visited[idx(a+d*j/k,i)]=1}function ratio(){return loops.reduce((sum,o)=>sum+o.visited.reduce((a,b)=>a+b,0)/o.visited.length*o.length,0)/total}
-function reset(){i=startI;s=start;let a=surf(s,i);p=add(a.p,mul(a.n,R));n=a.n;v=V(0,0);dir=1;ground=true;jumps=twirls=0;time=0;run=ready=false;$('ready').hidden=true;prev=launch=null;cam={...p};boost=[0,0,0];spinAt=jumpAt=-100;notice='';noticeUntil=0;roll=twist=stride=acc=0;loops.forEach(o=>o.visited.fill(0));best=records[letter+'|'+mode];if(best==null)best=Infinity;$('stage').textContent='文字走り / '+letter+' / '+(mode==='boost'?'有り':'無し');$('start').textContent='START';$('start').style.display='block'}function mult(){return mode==='normal'?1:boost.reduce((m,t,j)=>m*(t>time?[1.5,1.2,1.2][j]:1),1)}function activate(j,d){if(mode==='boost')boost[j]=time+d}function auto(s,i,d){let scores=[-1,1].map(k=>{let q=0;for(let a=16;a<=96;a+=4)q+=1-loops[i].visited[idx(s+k*a,i)];return q});return scores[0]>scores[1]?-1:scores[1]>scores[0]?1:d}function takeoff(){launch={s,i,distance:0};ground=false;jumps=1;twirls=0;prev=near(p)}
+function reset(){i=startI;s=start;let a=surf(s,i);p=add(a.p,mul(a.n,R));n=a.n;v=V(0,0);dir=1;ground=true;jumps=twirls=0;time=runTick=0;run=ready=false;$('ready').hidden=true;prev=launch=null;cam={...p};boost=[0,0,0];spinAt=jumpAt=-100;notice='';noticeUntil=0;roll=twist=stride=0;loops.forEach(o=>o.visited.fill(0));best=recordBook.best[recordKey()]?.clearTime ?? Infinity;$('stage').textContent='文字走り / '+letter+' / '+(mode==='boost'?'有り':'無し');$('start').textContent='START';$('start').style.display='block'}function mult(){return mode==='normal'?1:boost.reduce((m,t,j)=>m*(t>time?[1.5,1.2,1.2][j]:1),1)}function activate(j,d){if(mode==='boost')boost[j]=time+d}function auto(s,i,d){let scores=[-1,1].map(k=>{let q=0;for(let a=16;a<=96;a+=4)q+=1-loops[i].visited[idx(s+k*a,i)];return q});return scores[0]>scores[1]?-1:scores[1]>scores[0]?1:d}function takeoff(){launch={s,i,distance:0};ground=false;jumps=1;twirls=0;prev=near(p)}
 function action(k){if(!run)return;let t=ground?surf(s,i).t:V(-n.y,n.x);if(k==='turn'){dir*=-1;if(!ground)v=add(v,mul(t,-2*dot(v,t)));return}if(k==='jump'){if(ground){let a=surf(s-20,i),b=surf(s+20,i);if(dot(a.t,b.t)<.9)activate(0,1.8);v=add(mul(t,dir*SPEED*mult()),mul(n,440));takeoff()}else if(jumps<2){let up=unit(sub(p,loops[i].c));v=add(v,mul(up,220-dot(v,up)));jumps++}else return;jumpAt=time;if(time-spinAt<=.5){activate(1,1.2);if(mode==='boost')v=add(v,mul(t,dir*SPEED*.2));spinAt=-100}}if(k==='spin'&&ground){let old=s;s=wrap(s-dir*20,i);mark(old,s,i);let a=surf(s,i);n=a.n;p=add(a.p,mul(n,R));v=add(mul(a.t,dir*SPEED*mult()*1.85),mul(n,310));takeoff();spinAt=time;jumpAt=-100;roll=.35}if(k==='twirl'&&!ground&&twirls<2){twirls++;twist=.25;let up=unit(sub(p,loops[i].c));if(time-jumpAt<=.3){let q=dot(v,up);v=add(v,mul(up,Math.min(q,-80)-q));activate(2,1.2);if(mode==='boost')v=add(v,mul(t,dir*SPEED*.2));jumpAt=-100;notice='MINI JUMP';noticeUntil=time+1}else{v=add(v,mul(t,dir*115));let q=dot(v,up);if(q<100)v=add(v,mul(up,100-q))}}}
 function step(dt){if(!run)return;time+=dt;roll=Math.max(0,roll-dt);twist=Math.max(0,twist-dt);if(ground){let old=s,ds=dir*SPEED*mult()*dt;s=wrap(s+ds,i);stride+=Math.abs(ds);let a=surf(s,i);p=add(a.p,mul(a.n,R));n=a.n;mark(old,s,i)}else{let other=i,dist=L(sub(p,loops[i].c));for(let j=0;j<loops.length;j++){let d=L(sub(p,loops[j].c));if(d<dist){dist=d;other=j}}if(other!==i&&dist+8<L(sub(p,loops[i].c)))i=other;v=add(v,mul(unit(sub(loops[i].c,p)),G*dt));let q=add(p,mul(v,dt)),hit=near(q);launch.distance+=L(sub(q,p));if(hit.d<=RANGE){if(prev&&prev.i===hit.i&&prev.d<=RANGE&&Math.abs(diff(prev.s,hit.s,hit.i))<=Math.max(10,L(v)*dt*4))mark(prev.s,hit.s,hit.i);else mark(hit.s,hit.s,hit.i)}prev=hit;let x=Math.floor(q.x),y=Math.floor(q.y),inside=x>=0&&x<N&&y>=0&&y<N&&mask[y*N+x];if((hit.d<=R&&dot(v,hit.n)<0)||inside){let crossed=launch.i!==hit.i,shortcut=crossed||Math.abs(diff(launch.s,hit.s,hit.i))>launch.distance*1.3+65;i=hit.i;s=hit.s;n=hit.n;p=add(hit.p,mul(n,R));ground=true;jumps=twirls=0;roll=twist=0;if(shortcut){dir=auto(s,i,dir);notice=crossed?'渡り成功':'SHORTCUT';noticeUntil=time+1.5}mark(s,s,i);prev=launch=null}else{p=q;n=unit(sub(p,loops[i].c))}}const coverage = ratio();
   if (!ready && coverage >= .7) {
@@ -194,17 +295,25 @@ function step(dt){if(!run)return;time+=dt;roll=Math.max(0,roll-dt);twist=Math.ma
 
 function finish(coverage) {
   const previousBest = best;
-  const newRecord = time < previousBest;
-  if (newRecord) {
-    best = time;
-    records[letter + '|' + mode] = best;
-    try { localStorage.setItem('moji033', JSON.stringify(records)); } catch {}
-  }
+  const clearTime = runTick / TICK_RATE;
+  const newRecord = clearTime < previousBest;
 
-  const delta = time - previousBest;
+  const record = {
+    gameVersion:GAME_VERSION, terrainVersion:TERRAIN_VERSION, timingVersion:TIMING_VERSION,
+    letter, mode, clearTime, clearTick:runTick, tickRate:TICK_RATE,
+    coverage, inputs:inputHistory, lateInputs
+  };
+  if (newRecord) {
+    best = clearTime;
+    recordBook.best[recordKey()] = record;
+  }
+  recordBook.last = record;
+  try { localStorage.setItem(RECORD_KEY, JSON.stringify(recordBook)); } catch {}
+
+  const delta = clearTime - previousBest;
   const formatTime = value => value.toFixed(4) + ' 秒';
   $('resultStage').textContent = '「' + letter + '」 / ブースト' + (mode === 'boost' ? '有り' : '無し');
-  $('resultTime').textContent = formatTime(time);
+  $('resultTime').textContent = formatTime(clearTime);
   $('resultBest').textContent = formatTime(best);
   $('resultDelta').textContent = Number.isFinite(previousBest)
     ? (delta > 0 ? '+' : delta < 0 ? '−' : '') + formatTime(Math.abs(delta))
@@ -216,15 +325,49 @@ function finish(coverage) {
   $('resultTitle').focus({preventScroll:true});
 }
 
-function draw(dt){let w=cv.clientWidth,h=cv.clientHeight,dpr=Math.min(2,devicePixelRatio||1);if(cv.width!==Math.round(w*dpr)||cv.height!==Math.round(h*dpr)){cv.width=Math.round(w*dpr);cv.height=Math.round(h*dpr)}g.setTransform(dpr,0,0,dpr,0,0);g.fillStyle='#071522';g.fillRect(0,0,w,h);cam.x+=(p.x-cam.x)*Math.min(1,dt*14);cam.y+=(p.y-cam.y)*Math.min(1,dt*14);let full=$('full').checked,z=full?Math.min(w/1050,h/1150):.86,c=full?V(500,500):cam;g.save();g.translate(w/2,h*.45);g.scale(z,z);g.translate(-c.x,-c.y);g.strokeStyle='#183346';g.lineWidth=1;g.beginPath();for(let x=-1000;x<2000;x+=60){g.moveTo(x,-1000);g.lineTo(x,2000)}for(let y=-1000;y<2000;y+=60){g.moveTo(-1000,y);g.lineTo(2000,y)}g.stroke();if($('grav').checked){for(let x=0;x<N;x+=30)for(let y=0;y<N;y+=30){let k=0,d=Infinity;loops.forEach((o,j)=>{let a=L(sub(V(x,y),o.c));if(a<d){d=a;k=j}});g.fillStyle=['#42a5f533','#ffb74d33','#ab47bc33','#66bb6a33'][k%4];g.fillRect(x,y,30,30)}}g.shadowColor='#49dce9';g.shadowBlur=12;g.drawImage(glyph,0,0);g.shadowBlur=0;loops.forEach((o,j)=>{g.strokeStyle='#37d9b3';g.lineWidth=5;g.beginPath();for(let k=0;k<o.visited.length;k++)if(o.visited[k]){let a=surf(k/o.visited.length*o.length,j);g.moveTo(a.p.x-a.t.x*2.5,a.p.y-a.t.y*2.5);g.lineTo(a.p.x+a.t.x*2.5,a.p.y+a.t.y*2.5)}g.stroke();if($('grav').checked){g.fillStyle='#ffdf70';g.beginPath();g.arc(o.c.x,o.c.y,8,0,7);g.fill()}});let a=surf(goal,goalI);g.save();g.translate(a.p.x,a.p.y);g.rotate(Math.atan2(a.t.y,a.t.x));g.fillStyle=ready?'#5ce5c566':'#ffffff15';g.fillRect(-20,-RANGE,40,RANGE);g.strokeStyle=ready?'#ffdf70':'#ffffff55';g.lineWidth=ready?3:1;g.strokeRect(-20,-RANGE,40,RANGE);for(let x=0;x<4;x++)for(let y=0;y<3;y++){g.fillStyle=(x+y)%2?'#071522':'white';g.fillRect(x*8-16,y*8-24,8,8)}g.restore();let m=mult(),color=m>=2?'#b04cff':m>=1.4?'#ff4141':m>=1.2?'#ffdf35':'#5ce5c5',phase=stride/8;g.save();g.translate(p.x,p.y);g.rotate(Math.atan2(n.x,-n.y));g.scale(dir,1);if(roll>0)g.rotate((1-roll/.35)*Math.PI*2);else if(ground)g.rotate(.12);if(twist>0)g.scale(Math.cos((1-twist/.25)*Math.PI*2),1);if(ground)g.translate(0,-Math.abs(Math.sin(phase))*2);for(let j=0;j<2;j++){let q=phase+j*Math.PI,dx=ground?Math.sin(q)*9:(j?5:-5),lift=ground?Math.max(0,Math.cos(q))*5:5;g.strokeStyle=color;g.globalAlpha=j?.65:1;g.lineWidth=4;g.lineCap='round';g.beginPath();g.moveTo(j?4:-4,5);g.lineTo(dx*.5,9-lift*.5);g.lineTo(dx,13-lift);g.stroke()}g.globalAlpha=1;g.fillStyle=color;g.beginPath();if(g.roundRect)g.roundRect(-10,-15,20,24,4);else g.rect(-10,-15,20,24);g.fill();g.fillStyle='#071522';g.fillRect(1,-9,3,6);g.fillRect(6,-9,3,6);if(m>1){g.strokeStyle=color;g.globalAlpha=.5;g.beginPath();g.moveTo(-14,-8);g.lineTo(-30,-8);g.moveTo(-14,1);g.lineTo(-35,1);g.stroke()}g.restore();g.restore();g.save();g.translate(w-95,60);g.scale(.08,.08);g.drawImage(glyph,0,0);g.fillStyle=color;g.beginPath();g.arc(p.x,p.y,45,0,7);g.fill();g.restore();$('time').textContent=time.toFixed(4);$('pct').textContent=(ratio()*100).toFixed(1)+'%';$('status').textContent='×'+m.toFixed(2)+' / クルン '+(2-twirls)+'/2'+(time<noticeUntil?' / '+notice:'')+(best<Infinity?' / BEST '+best.toFixed(4):'')}
+function draw(dt){let w=cv.clientWidth,h=cv.clientHeight,dpr=Math.min(2,devicePixelRatio||1);if(cv.width!==Math.round(w*dpr)||cv.height!==Math.round(h*dpr)){cv.width=Math.round(w*dpr);cv.height=Math.round(h*dpr)}g.setTransform(dpr,0,0,dpr,0,0);g.fillStyle='#071522';g.fillRect(0,0,w,h);cam.x+=(p.x-cam.x)*Math.min(1,dt*14);cam.y+=(p.y-cam.y)*Math.min(1,dt*14);let full=$('full').checked,z=full?Math.min(w/1050,h/1150):.86,c=full?V(500,500):cam;g.save();g.translate(w/2,h*.45);g.scale(z,z);g.translate(-c.x,-c.y);g.strokeStyle='#183346';g.lineWidth=1;g.beginPath();for(let x=-1000;x<2000;x+=60){g.moveTo(x,-1000);g.lineTo(x,2000)}for(let y=-1000;y<2000;y+=60){g.moveTo(-1000,y);g.lineTo(2000,y)}g.stroke();if($('grav').checked){for(let x=0;x<N;x+=30)for(let y=0;y<N;y+=30){let k=0,d=Infinity;loops.forEach((o,j)=>{let a=L(sub(V(x,y),o.c));if(a<d){d=a;k=j}});g.fillStyle=['#42a5f533','#ffb74d33','#ab47bc33','#66bb6a33'][k%4];g.fillRect(x,y,30,30)}}g.shadowColor='#49dce9';g.shadowBlur=12;g.drawImage(glyph,0,0);g.shadowBlur=0;loops.forEach((o,j)=>{g.strokeStyle='#37d9b3';g.lineWidth=5;g.beginPath();for(let k=0;k<o.visited.length;k++)if(o.visited[k]){let a=surf(k/o.visited.length*o.length,j);g.moveTo(a.p.x-a.t.x*2.5,a.p.y-a.t.y*2.5);g.lineTo(a.p.x+a.t.x*2.5,a.p.y+a.t.y*2.5)}g.stroke();if($('grav').checked){g.fillStyle='#ffdf70';g.beginPath();g.arc(o.c.x,o.c.y,8,0,7);g.fill()}});let a=surf(goal,goalI);g.save();g.translate(a.p.x,a.p.y);g.rotate(Math.atan2(a.t.y,a.t.x));g.fillStyle=ready?'#5ce5c566':'#ffffff15';g.fillRect(-20,-RANGE,40,RANGE);g.strokeStyle=ready?'#ffdf70':'#ffffff55';g.lineWidth=ready?3:1;g.strokeRect(-20,-RANGE,40,RANGE);for(let x=0;x<4;x++)for(let y=0;y<3;y++){g.fillStyle=(x+y)%2?'#071522':'white';g.fillRect(x*8-16,y*8-24,8,8)}g.restore();let m=mult(),color=m>=2?'#b04cff':m>=1.4?'#ff4141':m>=1.2?'#ffdf35':'#5ce5c5',phase=stride/8;g.save();g.translate(p.x,p.y);g.rotate(Math.atan2(n.x,-n.y));g.scale(dir,1);if(roll>0)g.rotate((1-roll/.35)*Math.PI*2);else if(ground)g.rotate(.12);if(twist>0)g.scale(Math.cos((1-twist/.25)*Math.PI*2),1);if(ground)g.translate(0,-Math.abs(Math.sin(phase))*2);for(let j=0;j<2;j++){let q=phase+j*Math.PI,dx=ground?Math.sin(q)*9:(j?5:-5),lift=ground?Math.max(0,Math.cos(q))*5:5;g.strokeStyle=color;g.globalAlpha=j?.65:1;g.lineWidth=4;g.lineCap='round';g.beginPath();g.moveTo(j?4:-4,5);g.lineTo(dx*.5,9-lift*.5);g.lineTo(dx,13-lift);g.stroke()}g.globalAlpha=1;g.fillStyle=color;g.beginPath();if(g.roundRect)g.roundRect(-10,-15,20,24,4);else g.rect(-10,-15,20,24);g.fill();g.fillStyle='#071522';g.fillRect(1,-9,3,6);g.fillRect(6,-9,3,6);if(m>1){g.strokeStyle=color;g.globalAlpha=.5;g.beginPath();g.moveTo(-14,-8);g.lineTo(-30,-8);g.moveTo(-14,1);g.lineTo(-35,1);g.stroke()}g.restore();g.restore();g.save();g.translate(w-95,60);g.scale(.08,.08);g.drawImage(glyph,0,0);g.fillStyle=color;g.beginPath();g.arc(p.x,p.y,45,0,7);g.fill();g.restore();$('time').textContent=(runTick / TICK_RATE).toFixed(4);$('pct').textContent=(ratio()*100).toFixed(1)+'%';$('status').textContent='×'+m.toFixed(2)+' / クルン '+(2-twirls)+'/2'+(time<noticeUntil?' / '+notice:'')+(best<Infinity?' / BEST '+best.toFixed(4):'')}
+
 function beginRun() {
   clearGameInputs();
-  acc = 0;
-  last = performance.now();
+  raceStart = performance.now();
+  runTick = 0;
+  pendingInputs = [];
+  pendingIndex = 0;
+  inputHistory = [];
+  lateInputs = 0;
   run = true;
   $('start').style.display = 'none';
 }
 
+function queueAction(key, event) {
+  if (!run) return;
+  const now = performance.now();
+  const stamp = event.timeStamp > 0 && event.timeStamp <= now ? event.timeStamp : now;
+  // Apply inputs before the first tick after the input timestamp.
+  const requestedTick = Math.floor((stamp - raceStart)*TICK_RATE/1000)+1;
+  const tick = Math.max(1,requestedTick,runTick+1,pendingInputs[pendingInputs.length-1]?.[0] || 0);
+  if (requestedTick >= 1 && requestedTick <= runTick) lateInputs++;
+  pendingInputs.push([tick,key]);
+}
+
+function advanceRace(now) {
+  const due = Math.floor((now-raceStart)*TICK_RATE/1000);
+  // Bound the work per frame while keeping elapsed ticks for later frames.
+  const target = Math.min(due,runTick+MAX_TICKS_PER_FRAME);
+  while (run && runTick < target) {
+    runTick++;
+    while (pendingIndex < pendingInputs.length && pendingInputs[pendingIndex][0] === runTick) {
+      const input = pendingInputs[pendingIndex++];
+      inputHistory.push(input);
+      action(input[1]);
+    }
+    step(STEP);
+  }
+  if (pendingIndex === pendingInputs.length) {
+    pendingInputs = [];
+    pendingIndex = 0;
+  }
+}
 function restartRun() {
   show('game');
   reset();
@@ -406,7 +549,7 @@ for (const button of gameButtons) {
     button.setPointerCapture(event.pointerId);
     activePointers.set(event.pointerId, button);
     button.classList.add('is-pressed');
-    action(key);
+    queueAction(key,event);
   };
   const release = event => {
     if (activePointers.get(event.pointerId) !== button) return;
@@ -415,7 +558,7 @@ for (const button of gameButtons) {
   };
   button.onpointerup = button.onpointercancel = button.onlostpointercapture = release;
   button.onclick = event => {
-    if (event.detail === 0 && page === 'game' && (key !== 'turn' || controlSettings.turn === 'button')) action(key);
+    if (event.detail === 0 && page === 'game' && (key !== 'turn' || controlSettings.turn === 'button')) queueAction(key,event);
   };
 }
 
@@ -433,8 +576,8 @@ cv.onpointerup = event => {
   const {x,y,start,moved} = gesture;
   gesture = null;
   const dx = Math.abs(event.clientX - x), dy = Math.abs(event.clientY - y);
-  if (controlSettings.turn === 'tap' && !moved && Math.hypot(dx,dy) <= 12 && performance.now()-start <= 350) action('turn');
-  if (controlSettings.turn === 'swipe' && dx >= 32 && dx >= dy * 1.5) action('turn');
+  if (controlSettings.turn === 'tap' && !moved && Math.hypot(dx,dy) <= 12 && performance.now()-start <= 350) queueAction('turn',event);
+  if (controlSettings.turn === 'swipe' && dx >= 32 && dx >= dy * 1.5) queueAction('turn',event);
 };
 cv.onpointercancel = cv.onlostpointercapture = event => {
   if (gesture && gesture.id === event.pointerId) gesture = null;
@@ -452,9 +595,19 @@ window.addEventListener('keydown',event => {
   const key = {z:'jump',x:'twirl',c:'spin',ArrowLeft:'turn',ArrowRight:'turn'}[event.key];
   if (!key || (key === 'turn' && controlSettings.turn !== 'button')) return;
   event.preventDefault();
-  action(key);
+  queueAction(key,event);
 });
-let last=performance.now();function frame(now){let dt=clamp((now-last)/1000,0,.08);last=now;if(page==='game'){acc+=dt;while(acc>=1/240 && page==='game'){step(1/240);acc-=1/240}if(page==='game')draw(dt)}requestAnimationFrame(frame)}requestAnimationFrame(frame);
+
+let lastDraw = performance.now();
+function frame(now) {
+  const dt = clamp((now-lastDraw)/1000,0,.08);
+  lastDraw = now;
+  if (run) advanceRace(now);
+  if (page === 'game') draw(dt);
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
 </script>
 </body>
 </html>
