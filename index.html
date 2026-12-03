@@ -26,13 +26,87 @@
 @keyframes result-arrive{from{opacity:.55;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
 @keyframes ready-arrive{from{opacity:.4;transform:scale(.9)}to{opacity:1;transform:scale(1)}}
 @media(prefers-reduced-motion:reduce){.result-card,#resultRecord,#ready{animation:none}}
+
+#home>#settingsBtn{position:absolute;top:max(8px,env(safe-area-inset-top));right:max(8px,env(safe-area-inset-right));width:44px;height:44px;padding:0;font-size:21px;z-index:2}
+#settings.on{justify-content:flex-start;overscroll-behavior:contain;padding:max(12px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+.settings-panel{width:min(100%,390px);margin:auto 0;flex:none}
+.settings-panel h2{margin:0 0 12px}
+.settings-panel p{margin:6px 0 10px;color:#a6c5d1;font-size:13px}
+.setting-row,.setting-slider{display:grid;align-items:center;gap:8px;min-height:44px}
+.setting-row{grid-template-columns:1fr auto}
+.setting-row select{min-height:40px;padding:4px 8px;border:1px solid #4c9ba9;border-radius:8px;background:#102b3d;color:inherit;font:inherit}
+.setting-slider{grid-template-columns:4em minmax(0,1fr) 4em}
+.setting-slider input{width:100%;margin:0;accent-color:#5ce5c5}
+.setting-slider output{text-align:right;font:14px monospace}
+.settings-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.settings-actions button{padding:8px;min-height:44px}
+#controlPreview{position:relative;height:clamp(180px,32vh,300px);overflow:hidden;border:1px solid #4c9ba9;border-radius:12px;background-color:#071522;background-image:linear-gradient(#183346 1px,transparent 1px),linear-gradient(90deg,#183346 1px,transparent 1px);background-size:22px 22px;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.preview-hud{position:absolute;top:7px;left:8px;color:#5ce5c5;font:bold 12px monospace}
+.preview-glyph{position:absolute;inset:0;display:grid;place-items:center;color:#dce6ed;font-size:clamp(70px,18vw,108px);font-weight:bold;text-shadow:0 0 8px #49dce9}
+.control-layer{position:absolute;pointer-events:none}
+#gameControls{inset:max(42px,calc(env(safe-area-inset-top) + 34px)) env(safe-area-inset-right) max(28px,calc(env(safe-area-inset-bottom) + 20px)) env(safe-area-inset-left)}
+#previewControls{inset:16px 0 11px}
+.control-layer .act{pointer-events:auto;-webkit-tap-highlight-color:transparent}
+#previewControls .act{cursor:grab}
+#previewControls .act.is-pressed{cursor:grabbing}
+.control-layer .act.is-pressed{background:#27616b;border-color:#bafff3;transform:translate(-50%,-50%) scale(.92)}
+#previewControls .act[aria-pressed="true"]{border-color:#ffdf70;z-index:1}
+#game.on{overflow:hidden;overscroll-behavior:none;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#tools,#start,#debug{z-index:2}
 </style>
 </head>
 <body>
-<section id="home" class="on"><div class="logo">文字走り</div><svg width="120" height="105" viewBox="0 0 120 105"><g transform="translate(60 47) rotate(12)"><path d="M-13 17L-30 30L-42 34M13 17L30 26L37 43" stroke="#5ce5c5" stroke-width="10" stroke-linecap="round" fill="none"/><rect x="-24" y="-30" width="48" height="49" rx="10" fill="#5ce5c5" stroke="#bafff3" stroke-width="2"/><rect x="2" y="-18" width="6" height="12" rx="2" fill="#071522"/><rect x="13" y="-18" width="6" height="12" rx="2" fill="#071522"/><path d="M-24 -5L-36 9M24 -4L35 -15" stroke="#5ce5c5" stroke-width="7" stroke-linecap="round"/></g></svg><form id="entry" class="wide">「<input id="letter" aria-label="走る文字" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" value="じ" placeholder="あ">」<button id="goBtn" type="submit" style="font-size:20px">走る</button></form><div id="error"></div><noscript><p style="font-size:12px">このプレビューではゲームを実行できません。JavaScript対応ブラウザで開いてください。</p></noscript><small style="font-size:11px;text-align:center;line-height:1.6;max-width:320px">現在の対応文字<br>ひらがな・カタカナ・アルファベット（大文字・小文字）<br>数字：0〜9 ／ 記号：※<br>漢字は現在未対応です。</small><button class="wide" id="rankBtn">ランキング</button><button class="wide" id="updateBtn">アプデ情報</button></section>
+<section id="home" class="on"><button type="button" id="settingsBtn" aria-label="操作設定">⚙</button><div class="logo">文字走り</div><svg width="120" height="105" viewBox="0 0 120 105"><g transform="translate(60 47) rotate(12)"><path d="M-13 17L-30 30L-42 34M13 17L30 26L37 43" stroke="#5ce5c5" stroke-width="10" stroke-linecap="round" fill="none"/><rect x="-24" y="-30" width="48" height="49" rx="10" fill="#5ce5c5" stroke="#bafff3" stroke-width="2"/><rect x="2" y="-18" width="6" height="12" rx="2" fill="#071522"/><rect x="13" y="-18" width="6" height="12" rx="2" fill="#071522"/><path d="M-24 -5L-36 9M24 -4L35 -15" stroke="#5ce5c5" stroke-width="7" stroke-linecap="round"/></g></svg><form id="entry" class="wide">「<input id="letter" aria-label="走る文字" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" value="じ" placeholder="あ">」<button id="goBtn" type="submit" style="font-size:20px">走る</button></form><div id="error"></div><noscript><p style="font-size:12px">このプレビューではゲームを実行できません。JavaScript対応ブラウザで開いてください。</p></noscript><small style="font-size:11px;text-align:center;line-height:1.6;max-width:320px">現在の対応文字<br>ひらがな・カタカナ・アルファベット（大文字・小文字）<br>数字：0〜9 ／ 記号：※<br>漢字は現在未対応です。</small><button class="wide" id="rankBtn">ランキング</button><button class="wide" id="updateBtn">アプデ情報</button></section>
 <section id="mode"><div id="chosen" style="font-size:100px"></div><button class="wide" data-mode="normal">ブースト無し</button><button class="wide" data-mode="boost">ブースト有り</button><button data-home>戻る</button></section>
-<section id="rank"><h2>ランキング</h2><small>端末内の自己ベスト（世界ランキング未接続）</small><div id="records"></div><button id="rankBack">戻る</button></section><section id="update"><h2>アプデ情報</h2><p>Ver.0.0.35<br>クリア結果・自己ベストとの差を表示<br>NEW RECORD演出・即時リトライ<br>走破率70％の通知・ゴール強調</p><p>Ver.0.0.34a<br>文字入力・モード選択・走行モーション<br>クルン2回・ミニジャンプブースト<br>数字0〜9追加・漢字の受付停止</p><button data-home>戻る</button></section>
-<section id="game"><canvas id="cv"></canvas><div id="hud"><small id="stage"></small><div id="time">0.0000</div><div id="pct">0.0%</div><small id="status"></small><div id="ready" role="status" hidden>70% 達成 / ゴール可能</div></div><div id="tools"><button id="retry">リトライ</button><button data-home>ロビー</button></div><button id="start">START</button><button class="act" data-k="turn" style="left:16%;top:86%">反転</button><button class="act" data-k="jump" style="left:83%;top:69%">JUMP</button><button class="act" data-k="spin" style="left:56%;top:86%">SPIN</button><button class="act" data-k="twirl" style="left:83%;top:86%">クルン</button><div id="debug"><label><input type="checkbox" id="full">全体表示</label>　<label><input type="checkbox" id="grav">重力圏</label></div></section>
+<section id="rank"><h2>ランキング</h2><small>端末内の自己ベスト（世界ランキング未接続）</small><div id="records"></div><button id="rankBack">戻る</button></section><section id="update"><h2>アプデ情報</h2><p>Ver.0.0.36<br>反転操作をタップ・スワイプ・ボタンから選択<br>操作ボタンの配置・サイズ・透明度を保存<br>同時タッチと連続入力に対応</p><p>Ver.0.0.35<br>クリア結果・自己ベストとの差を表示<br>NEW RECORD演出・即時リトライ<br>走破率70％の通知・ゴール強調</p><p>Ver.0.0.34a<br>文字入力・モード選択・走行モーション<br>クルン2回・ミニジャンプブースト<br>数字0〜9追加・漢字の受付停止</p><button data-home>戻る</button></section>
+<section id="game"><canvas id="cv"></canvas><div id="hud"><small id="stage"></small><div id="time">0.0000</div><div id="pct">0.0%</div><small id="status"></small><div id="ready" role="status" hidden>70% 達成 / ゴール可能</div></div><div id="tools"><button id="retry">リトライ</button><button data-home>ロビー</button></div><button id="start">START</button><div id="gameControls" class="control-layer">
+    <button type="button" class="act" data-k="turn" aria-label="反転">反転</button>
+    <button type="button" class="act" data-k="jump" aria-label="ジャンプ">JUMP</button>
+    <button type="button" class="act" data-k="spin" aria-label="スピンジャンプ">SPIN</button>
+    <button type="button" class="act" data-k="twirl" aria-label="クルン">クルン</button>
+  </div><div id="debug"><label><input type="checkbox" id="full">全体表示</label>　<label><input type="checkbox" id="grav">重力圏</label></div></section>
+
+<section id="settings" aria-labelledby="settingsTitle">
+  <div class="settings-panel">
+    <h2 id="settingsTitle">操作設定</h2>
+    <label class="setting-row" for="turnMode">反転方式
+      <select id="turnMode">
+        <option value="tap">タップ</option>
+        <option value="swipe">スワイプ</option>
+        <option value="button">ボタン</option>
+      </select>
+    </label>
+    <p id="turnHelp"></p>
+    <div id="controlPreview" aria-label="ゲーム画面のプレビュー">
+      <div class="preview-hud" aria-hidden="true">0.0000<br>0.0%</div>
+      <div class="preview-glyph" aria-hidden="true">じ</div>
+      <div id="previewControls" class="control-layer">
+    <button type="button" class="act" data-k="turn" aria-label="反転">反転</button>
+    <button type="button" class="act" data-k="jump" aria-label="ジャンプ">JUMP</button>
+    <button type="button" class="act" data-k="spin" aria-label="スピンジャンプ">SPIN</button>
+    <button type="button" class="act" data-k="twirl" aria-label="クルン">クルン</button>
+  </div>
+    </div>
+    <p>ボタンをドラッグして移動できます。</p>
+    <label class="setting-row" for="editControl">調整するボタン
+      <select id="editControl">
+        <option value="jump">ジャンプ</option><option value="twirl">クルン</option>
+        <option value="spin">スピンジャンプ</option><option value="turn">反転</option>
+      </select>
+    </label>
+    <label class="setting-slider" for="controlSize"><span>大きさ</span>
+      <input id="controlSize" type="range" min="44" max="110"><output id="sizeValue"></output>
+    </label>
+    <label class="setting-slider" for="controlOpacity"><span>透明度</span>
+      <input id="controlOpacity" type="range" min="0" max="70"><output id="opacityValue"></output>
+    </label>
+    <div class="settings-actions">
+      <button id="resetControls" type="button">初期配置に戻す</button>
+      <button id="settingsBack" type="button">ロビーに戻る</button>
+    </div>
+    <small id="settingsStatus" role="status"></small>
+  </div>
+</section>
 <section id="result" aria-labelledby="resultTitle">
   <div class="result-card" id="resultCard">
     <h2 id="resultTitle" tabindex="-1">GOAL</h2>
@@ -55,7 +129,12 @@
 window.addEventListener("error",function(e){var el=document.getElementById("error");if(el)el.textContent="動作エラー: "+e.message;});
 const $=id=>document.getElementById(id),cv=$('cv'),g=cv.getContext('2d'),V=(x,y)=>({x,y}),add=(a,b)=>V(a.x+b.x,a.y+b.y),sub=(a,b)=>V(a.x-b.x,a.y-b.y),mul=(a,k)=>V(a.x*k,a.y*k),dot=(a,b)=>a.x*b.x+a.y*b.y,L=a=>Math.hypot(a.x,a.y),unit=a=>mul(a,1/(L(a)||1)),clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 const R=12,G=950,SPEED=310,RANGE=155,N=1000;let page='home',letter='',mode='boost',loops=[],total=0,mask,glyph,startI,goalI,start,goal;let s,i,p,v,n,dir,ground,jumps,twirls,time,run=false,ready=false,prev,launch,cam,boost,spinAt,jumpAt,notice,noticeUntil,acc=0,roll=0,twist=0,stride=0,best=Infinity;let records={};try{records=JSON.parse(localStorage.getItem('moji033')||'{}')}catch{}
-function show(id){page=id;run=false;document.querySelectorAll('section').forEach(e=>e.classList.toggle('on',e.id===id))}document.querySelectorAll('[data-home]').forEach(b=>b.onclick=()=>show('home'));
+function show(id) {
+  page = id;
+  run = false;
+  document.querySelectorAll('section').forEach(e => e.classList.toggle('on', e.id === id));
+  if (id === 'game' || id === 'settings') renderControls();
+}document.querySelectorAll('[data-home]').forEach(b=>b.onclick=()=>show('home'));
 const entry = $('entry');
 const letterInput = $('letter');
 let composing = false;
@@ -139,6 +218,7 @@ function finish(coverage) {
 
 function draw(dt){let w=cv.clientWidth,h=cv.clientHeight,dpr=Math.min(2,devicePixelRatio||1);if(cv.width!==Math.round(w*dpr)||cv.height!==Math.round(h*dpr)){cv.width=Math.round(w*dpr);cv.height=Math.round(h*dpr)}g.setTransform(dpr,0,0,dpr,0,0);g.fillStyle='#071522';g.fillRect(0,0,w,h);cam.x+=(p.x-cam.x)*Math.min(1,dt*14);cam.y+=(p.y-cam.y)*Math.min(1,dt*14);let full=$('full').checked,z=full?Math.min(w/1050,h/1150):.86,c=full?V(500,500):cam;g.save();g.translate(w/2,h*.45);g.scale(z,z);g.translate(-c.x,-c.y);g.strokeStyle='#183346';g.lineWidth=1;g.beginPath();for(let x=-1000;x<2000;x+=60){g.moveTo(x,-1000);g.lineTo(x,2000)}for(let y=-1000;y<2000;y+=60){g.moveTo(-1000,y);g.lineTo(2000,y)}g.stroke();if($('grav').checked){for(let x=0;x<N;x+=30)for(let y=0;y<N;y+=30){let k=0,d=Infinity;loops.forEach((o,j)=>{let a=L(sub(V(x,y),o.c));if(a<d){d=a;k=j}});g.fillStyle=['#42a5f533','#ffb74d33','#ab47bc33','#66bb6a33'][k%4];g.fillRect(x,y,30,30)}}g.shadowColor='#49dce9';g.shadowBlur=12;g.drawImage(glyph,0,0);g.shadowBlur=0;loops.forEach((o,j)=>{g.strokeStyle='#37d9b3';g.lineWidth=5;g.beginPath();for(let k=0;k<o.visited.length;k++)if(o.visited[k]){let a=surf(k/o.visited.length*o.length,j);g.moveTo(a.p.x-a.t.x*2.5,a.p.y-a.t.y*2.5);g.lineTo(a.p.x+a.t.x*2.5,a.p.y+a.t.y*2.5)}g.stroke();if($('grav').checked){g.fillStyle='#ffdf70';g.beginPath();g.arc(o.c.x,o.c.y,8,0,7);g.fill()}});let a=surf(goal,goalI);g.save();g.translate(a.p.x,a.p.y);g.rotate(Math.atan2(a.t.y,a.t.x));g.fillStyle=ready?'#5ce5c566':'#ffffff15';g.fillRect(-20,-RANGE,40,RANGE);g.strokeStyle=ready?'#ffdf70':'#ffffff55';g.lineWidth=ready?3:1;g.strokeRect(-20,-RANGE,40,RANGE);for(let x=0;x<4;x++)for(let y=0;y<3;y++){g.fillStyle=(x+y)%2?'#071522':'white';g.fillRect(x*8-16,y*8-24,8,8)}g.restore();let m=mult(),color=m>=2?'#b04cff':m>=1.4?'#ff4141':m>=1.2?'#ffdf35':'#5ce5c5',phase=stride/8;g.save();g.translate(p.x,p.y);g.rotate(Math.atan2(n.x,-n.y));g.scale(dir,1);if(roll>0)g.rotate((1-roll/.35)*Math.PI*2);else if(ground)g.rotate(.12);if(twist>0)g.scale(Math.cos((1-twist/.25)*Math.PI*2),1);if(ground)g.translate(0,-Math.abs(Math.sin(phase))*2);for(let j=0;j<2;j++){let q=phase+j*Math.PI,dx=ground?Math.sin(q)*9:(j?5:-5),lift=ground?Math.max(0,Math.cos(q))*5:5;g.strokeStyle=color;g.globalAlpha=j?.65:1;g.lineWidth=4;g.lineCap='round';g.beginPath();g.moveTo(j?4:-4,5);g.lineTo(dx*.5,9-lift*.5);g.lineTo(dx,13-lift);g.stroke()}g.globalAlpha=1;g.fillStyle=color;g.beginPath();if(g.roundRect)g.roundRect(-10,-15,20,24,4);else g.rect(-10,-15,20,24);g.fill();g.fillStyle='#071522';g.fillRect(1,-9,3,6);g.fillRect(6,-9,3,6);if(m>1){g.strokeStyle=color;g.globalAlpha=.5;g.beginPath();g.moveTo(-14,-8);g.lineTo(-30,-8);g.moveTo(-14,1);g.lineTo(-35,1);g.stroke()}g.restore();g.restore();g.save();g.translate(w-95,60);g.scale(.08,.08);g.drawImage(glyph,0,0);g.fillStyle=color;g.beginPath();g.arc(p.x,p.y,45,0,7);g.fill();g.restore();$('time').textContent=time.toFixed(4);$('pct').textContent=(ratio()*100).toFixed(1)+'%';$('status').textContent='×'+m.toFixed(2)+' / クルン '+(2-twirls)+'/2'+(time<noticeUntil?' / '+notice:'')+(best<Infinity?' / BEST '+best.toFixed(4):'')}
 function beginRun() {
+  clearGameInputs();
   acc = 0;
   last = performance.now();
   run = true;
@@ -154,7 +234,227 @@ function restartRun() {
 $('start').onclick = beginRun;
 $('retry').onclick = restartRun;
 $('again').onclick = restartRun;
-document.querySelectorAll('[data-k]').forEach(b=>b.onpointerdown=e=>{e.preventDefault();action(b.dataset.k)});cv.onpointerdown=()=>action('turn');window.addEventListener('keydown',e=>{if(page!=='game'||e.repeat)return;let k={z:'jump',x:'twirl',c:'spin',ArrowLeft:'turn',ArrowRight:'turn'}[e.key];if(k){e.preventDefault();action(k)}});let last=performance.now();function frame(now){let dt=clamp((now-last)/1000,0,.08);last=now;if(page==='game'){acc+=dt;while(acc>=1/240 && page==='game'){step(1/240);acc-=1/240}if(page==='game')draw(dt)}requestAnimationFrame(frame)}requestAnimationFrame(frame);
+
+const controlStorageKey = 'mojibashiri-controls-v1';
+const defaultControls = {
+  turn: {x:.16, y:.86, size:68, transparency:0},
+  jump: {x:.83, y:.69, size:68, transparency:0},
+  spin: {x:.56, y:.86, size:68, transparency:0},
+  twirl: {x:.83, y:.86, size:68, transparency:0}
+};
+const turnInstructions = {
+  tap: '操作ボタン以外のゲーム画面をタップすると反転します。',
+  swipe: 'ゲーム画面を左右にスワイプすると反転します。',
+  button: '反転ボタンを押すと反転します。'
+};
+
+function loadControls() {
+  let saved;
+  try { saved = JSON.parse(localStorage.getItem(controlStorageKey)); } catch {}
+  const buttons = {};
+  for (const [key, defaults] of Object.entries(defaultControls)) {
+    const stored = saved && saved.buttons && saved.buttons[key];
+    const value = (name, min, max) =>
+      stored && Number.isFinite(stored[name]) ? clamp(stored[name], min, max) : defaults[name];
+    buttons[key] = {
+      x:value('x',0,1), y:value('y',0,1),
+      size:value('size',44,110), transparency:value('transparency',0,70)
+    };
+  }
+  const turn = saved && Object.prototype.hasOwnProperty.call(turnInstructions, saved.turn) ? saved.turn : 'button';
+  return {turn, buttons};
+}
+
+let controlSettings = loadControls();
+const gameControls = $('gameControls');
+const previewControls = $('previewControls');
+const gameButtons = [...gameControls.querySelectorAll('.act')];
+const previewButtons = [...previewControls.querySelectorAll('.act')];
+let selectedControl = 'jump';
+let drag = null;
+let gesture = null;
+
+function saveControls() {
+  try {
+    localStorage.setItem(controlStorageKey, JSON.stringify(controlSettings));
+    $('settingsStatus').textContent = '';
+  } catch {
+    $('settingsStatus').textContent = 'このブラウザでは操作設定を保存できません。';
+  }
+}
+
+function layoutButton(button, width, height, scale) {
+  const {x,y,size,transparency} = controlSettings.buttons[button.dataset.k];
+  const diameter = Math.min(button.parentElement === previewControls ? Math.max(32, size * scale) : size, width, height);
+  const radius = diameter / 2;
+  button.style.width = button.style.height = diameter + 'px';
+  button.style.left = clamp(x * width, radius, width - radius) + 'px';
+  button.style.top = clamp(y * height, radius, height - radius) + 'px';
+  button.style.opacity = 1 - transparency / 100;
+}
+
+function renderControls() {
+  for (const [layer, buttons] of [[gameControls,gameButtons],[previewControls,previewButtons]]) {
+    const width = layer.clientWidth, height = layer.clientHeight;
+    const scale = layer === previewControls
+      ? Math.min(1, width / window.innerWidth, height / Math.max(1,window.innerHeight - 70))
+      : 1;
+    for (const button of buttons) {
+      const key = button.dataset.k;
+      button.hidden = key === 'turn' && controlSettings.turn !== 'button';
+      if (width && height) layoutButton(button, width, height, scale);
+      if (layer === previewControls) button.setAttribute('aria-pressed', String(key === selectedControl));
+    }
+  }
+}
+
+function refreshControlSettings() {
+  if (selectedControl === 'turn' && controlSettings.turn !== 'button') selectedControl = 'jump';
+  const {size,transparency} = controlSettings.buttons[selectedControl];
+  $('turnMode').value = controlSettings.turn;
+  $('turnHelp').textContent = turnInstructions[controlSettings.turn];
+  $('editControl').querySelector('[value="turn"]').hidden = controlSettings.turn !== 'button';
+  $('editControl').value = selectedControl;
+  $('controlSize').value = size;
+  $('controlOpacity').value = transparency;
+  $('sizeValue').textContent = size + ' px';
+  $('opacityValue').textContent = transparency + '%';
+  renderControls();
+}
+
+$('settingsBtn').onclick = () => {
+  if (page !== 'home') return;
+  show('settings');
+  refreshControlSettings();
+  $('turnMode').focus({preventScroll:true});
+};
+$('settingsBack').onclick = () => {
+  show('home');
+  $('settingsBtn').focus({preventScroll:true});
+};
+$('turnMode').onchange = event => {
+  controlSettings.turn = event.target.value;
+  refreshControlSettings();
+  saveControls();
+};
+$('editControl').onchange = event => {
+  selectedControl = event.target.value;
+  refreshControlSettings();
+};
+for (const [id, property] of [['controlSize','size'],['controlOpacity','transparency']]) {
+  $(id).oninput = event => {
+    controlSettings.buttons[selectedControl][property] = Number(event.target.value);
+    refreshControlSettings();
+    saveControls();
+  };
+}
+$('resetControls').onclick = () => {
+  // Reset button layout and appearance while keeping the chosen gesture.
+  controlSettings.buttons = Object.fromEntries(
+    Object.entries(defaultControls).map(([key,value]) => [key,{...value}])
+  );
+  refreshControlSettings();
+  saveControls();
+};
+
+for (const button of previewButtons) {
+  button.onclick = () => {
+    selectedControl = button.dataset.k;
+    refreshControlSettings();
+  };
+  button.onpointerdown = event => {
+    if (drag || event.button !== 0) return;
+    event.preventDefault();
+    const rect = button.getBoundingClientRect();
+    drag = {button,id:event.pointerId, x:event.clientX-rect.left-rect.width/2,
+      y:event.clientY-rect.top-rect.height/2};
+    selectedControl = button.dataset.k;
+    button.setPointerCapture(event.pointerId);
+    button.classList.add('is-pressed');
+    refreshControlSettings();
+  };
+  button.onpointermove = event => {
+    if (!drag || drag.id !== event.pointerId || drag.button !== button) return;
+    const rect = previewControls.getBoundingClientRect();
+    const radius = button.offsetWidth / 2;
+    const position = controlSettings.buttons[button.dataset.k];
+    position.x = clamp(event.clientX - rect.left - drag.x, radius, rect.width - radius) / rect.width;
+    position.y = clamp(event.clientY - rect.top - drag.y, radius, rect.height - radius) / rect.height;
+    renderControls();
+  };
+  const finishDrag = event => {
+    if (!drag || drag.id !== event.pointerId || drag.button !== button) return;
+    drag = null;
+    button.classList.remove('is-pressed');
+    saveControls();
+  };
+  button.onpointerup = button.onpointercancel = button.onlostpointercapture = finishDrag;
+}
+
+const activePointers = new Map();
+function clearGameInputs() {
+  gesture = null;
+  for (const button of gameButtons) button.classList.remove('is-pressed');
+  activePointers.clear();
+}
+
+for (const button of gameButtons) {
+  const key = button.dataset.k;
+  button.onpointerdown = event => {
+    if (page !== 'game' || !run || event.button !== 0 || (key === 'turn' && controlSettings.turn !== 'button')) return;
+    event.preventDefault();
+    button.setPointerCapture(event.pointerId);
+    activePointers.set(event.pointerId, button);
+    button.classList.add('is-pressed');
+    action(key);
+  };
+  const release = event => {
+    if (activePointers.get(event.pointerId) !== button) return;
+    activePointers.delete(event.pointerId);
+    if (![...activePointers.values()].includes(button)) button.classList.remove('is-pressed');
+  };
+  button.onpointerup = button.onpointercancel = button.onlostpointercapture = release;
+  button.onclick = event => {
+    if (event.detail === 0 && page === 'game' && (key !== 'turn' || controlSettings.turn === 'button')) action(key);
+  };
+}
+
+cv.onpointerdown = event => {
+  if (!run || gesture || event.button !== 0 || controlSettings.turn === 'button') return;
+  gesture = {id:event.pointerId, x:event.clientX, y:event.clientY, start:performance.now(), moved:false};
+  cv.setPointerCapture(event.pointerId);
+};
+cv.onpointermove = event => {
+  if (gesture && gesture.id === event.pointerId &&
+      Math.hypot(event.clientX - gesture.x,event.clientY - gesture.y) > 12) gesture.moved = true;
+};
+cv.onpointerup = event => {
+  if (!gesture || gesture.id !== event.pointerId) return;
+  const {x,y,start,moved} = gesture;
+  gesture = null;
+  const dx = Math.abs(event.clientX - x), dy = Math.abs(event.clientY - y);
+  if (controlSettings.turn === 'tap' && !moved && Math.hypot(dx,dy) <= 12 && performance.now()-start <= 350) action('turn');
+  if (controlSettings.turn === 'swipe' && dx >= 32 && dx >= dy * 1.5) action('turn');
+};
+cv.onpointercancel = cv.onlostpointercapture = event => {
+  if (gesture && gesture.id === event.pointerId) gesture = null;
+};
+
+$('game').oncontextmenu = $('controlPreview').oncontextmenu = event => event.preventDefault();
+if (typeof ResizeObserver === 'function') {
+  const resizeControls = new ResizeObserver(renderControls);
+  resizeControls.observe(gameControls);
+  resizeControls.observe(previewControls);
+}
+window.addEventListener('resize', renderControls);
+window.addEventListener('keydown',event => {
+  if (page !== 'game' || event.repeat) return;
+  const key = {z:'jump',x:'twirl',c:'spin',ArrowLeft:'turn',ArrowRight:'turn'}[event.key];
+  if (!key || (key === 'turn' && controlSettings.turn !== 'button')) return;
+  event.preventDefault();
+  action(key);
+});
+let last=performance.now();function frame(now){let dt=clamp((now-last)/1000,0,.08);last=now;if(page==='game'){acc+=dt;while(acc>=1/240 && page==='game'){step(1/240);acc-=1/240}if(page==='game')draw(dt)}requestAnimationFrame(frame)}requestAnimationFrame(frame);
 </script>
 </body>
 </html>
