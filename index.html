@@ -176,7 +176,7 @@ button.ranking-player-name{background:transparent;border:0;border-radius:4px;pad
 #records .local-replay-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;justify-content:space-between}
 #records .local-replay-row button{font-size:12px;padding:4px 8px;min-height:34px}
 
-#showBoostHud{width:auto;accent-color:#5ce5c5}
+#showBoostHud,#gameSound{width:auto;accent-color:#5ce5c5}
 #boostHud:not([hidden]){display:grid;gap:2px;min-width:136px;background:#071522d9;border-radius:6px;padding:4px;margin-top:4px;font-size:10px}
 #boostHud label{display:grid;grid-template-columns:4.3em 4em 2.6em;align-items:center;gap:3px}
 #boostHud meter{width:100%;height:10px;accent-color:#ffdf70}
@@ -314,6 +314,7 @@ button.ranking-player-name{background:transparent;border:0;border-radius:4px;pad
     </label>
     <label class="setting-toggle"><input id="showSplits" type="checkbox">スプリットタイムを表示</label>
     <label class="setting-toggle"><input id="showBoostHud" type="checkbox">ブースト残り時間を表示</label>
+    <label class="setting-toggle"><input id="gameSound" type="checkbox">効果音（SE）</label>
     <div class="settings-actions">
       <button id="resetControls" type="button">初期配置に戻す</button>
       <button id="settingsBack" type="button">ロビーに戻る</button>
@@ -1178,6 +1179,7 @@ function finish(coverage) {
   const previousBest = best;
   const clearTime = runTick / TICK_RATE;
   const newRecord = clearTime < previousBest;
+  playSound(newRecord?'record':'finish');
   telemetry('clear',{letter,mode,tick:runTick,coverage,pb:newRecord,daily:Boolean(runDailyDate)});
 
   const record = {
@@ -1351,7 +1353,71 @@ function paintBoostHud(multiplier) {
   });
 }
 
+const soundStorageKey='mojibashiri-sound-v1';
+let soundEnabled=readStorage(soundStorageKey)!==false;
+let soundContext,soundOutput;
+const lastSound=Object.create(null);
+const soundCues={
+  start:[[440,550,.075]],
+  jump:[[300,590,.11]],
+  twirl:[[780,480,.09]],
+  spin:[[480,1050,.12,0,.46],[980,660,.16,.085,.38]],
+  turn:[[460,310,.06]],
+  boost:[[520,980,.14]],
+  ready:[[520,520,.07],[780,780,.12,.085]],
+  finish:[[520,520,.075],[660,660,.075,.09],[780,780,.18,.18]],
+  record:[[520,520,.075],[660,660,.075,.09],[780,780,.09,.18],[1040,1040,.23,.28]]
+};
+$('gameSound').checked=soundEnabled;
+$('gameSound').onchange=event=>{
+  soundEnabled=event.target.checked;
+  try {localStorage.setItem(soundStorageKey,JSON.stringify(soundEnabled));} catch {}
+  if (soundEnabled) startSound();
+  else if (soundOutput) soundOutput.gain.value=0;
+};
+function startSound() {
+  if (!soundEnabled) return;
+  const Audio=window.AudioContext||window.webkitAudioContext;
+  if (!Audio) return;
+  try {
+    if (!soundContext) {
+      soundContext=new Audio();
+      soundOutput=soundContext.createGain();
+      soundOutput.connect(soundContext.destination);
+    }
+    soundOutput.gain.value=.16;
+    if (soundContext.state==='running') playSound('start');
+    else soundContext.resume().then(()=>{if(run || page==='settings') playSound('start');}).catch(()=>{});
+  } catch {}
+}
+function playSound(cue) {
+  if (!soundEnabled || document.hidden || soundContext?.state!=='running' || !soundOutput) return;
+  const now=soundContext.currentTime;
+  if (now-(lastSound[cue]??-1)<.08) return;
+  lastSound[cue]=now;
+  try {
+    for (const [from,to,duration,delay=0,peak=.26] of soundCues[cue]) {
+      const at=now+delay;
+      const oscillator=soundContext.createOscillator();
+      const envelope=soundContext.createGain();
+      oscillator.type=cue==='spin'||cue==='boost'?'triangle':'sine';
+      oscillator.frequency.setValueAtTime(from,at);
+      oscillator.frequency.exponentialRampToValueAtTime(to,at+duration);
+      envelope.gain.setValueAtTime(.001,at);
+      envelope.gain.linearRampToValueAtTime(peak,at+.01);
+      if (cue==='spin') envelope.gain.setValueAtTime(peak,at+.04);
+      envelope.gain.exponentialRampToValueAtTime(.001,at+duration);
+      oscillator.connect(envelope);
+      envelope.connect(soundOutput);
+      oscillator.onended=()=>{oscillator.disconnect();envelope.disconnect();};
+      oscillator.start(at);
+      oscillator.stop(at+duration);
+    }
+  } catch {}
+}
+
 function beginRun() {
+  startSound();
   clearGameInputs();
   splitTicks=Array(8).fill(0);
   statChange('starts');
@@ -1393,9 +1459,17 @@ function advanceRace(now) {
     while (pendingIndex < pendingInputs.length && pendingInputs[pendingIndex][0] === runTick) {
       const input = pendingInputs[pendingIndex++];
       inputHistory.push(input);
-      action(input[1]);
+      const key=input[1];
+      const accepted=key==='turn'||(key==='jump'&&(ground||jumps<2))||
+        (key==='spin'&&ground)||(key==='twirl'&&!ground&&twirls<2);
+      const previousBoost=boost[0]+boost[1]+boost[2];
+      action(key);
+      if (accepted) playSound(key);
+      if (boost[0]+boost[1]+boost[2]>previousBoost) playSound('boost');
     }
+    const wasReady=ready;
     step(STEP);
+    if (!wasReady && ready && run) playSound('ready');
   }
   if (run) advanceGhost();
   if (pendingIndex === pendingInputs.length) {
