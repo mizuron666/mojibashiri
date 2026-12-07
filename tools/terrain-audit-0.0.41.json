@@ -1,0 +1,5939 @@
+[
+  {
+    "letter": "ぁ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4694
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 635,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4694
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1328,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "あ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5656
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2078,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5656
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3641,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぃ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 1,
+          "ticks": 6909
+        },
+        "maxCoverage": 0.7401287749275882,
+        "longestFlightTicks": 1583,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 1,
+          "ticks": 6909
+        },
+        "maxCoverage": 0.7401287749275882,
+        "longestFlightTicks": 1583,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "い",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 1,
+          "ticks": 5917
+        },
+        "maxCoverage": 0.7242513712897085,
+        "longestFlightTicks": 1609,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 1,
+          "ticks": 7259
+        },
+        "maxCoverage": 0.7746741130406739,
+        "longestFlightTicks": 1609,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぅ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 2,
+          "ticks": 8618
+        },
+        "maxCoverage": 0.9024712973032514,
+        "longestFlightTicks": 1864,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 9,
+          "ticks": 5329
+        },
+        "maxCoverage": 0.8918632607487293,
+        "longestFlightTicks": 4743,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "う",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 9,
+          "ticks": 8637
+        },
+        "maxCoverage": 0.8700055342104487,
+        "longestFlightTicks": 2298,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8645200599358834,
+        "longestFlightTicks": 5847,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぇ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 1,
+          "ticks": 8826
+        },
+        "maxCoverage": 0.770058650051268,
+        "longestFlightTicks": 700,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 7,
+          "ticks": 7286
+        },
+        "maxCoverage": 0.8415878175154664,
+        "longestFlightTicks": 7060,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "え",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 2,
+          "ticks": 9521
+        },
+        "maxCoverage": 0.7778555653398812,
+        "longestFlightTicks": 1383,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 6,
+          "ticks": 6104
+        },
+        "maxCoverage": 0.7778555653398812,
+        "longestFlightTicks": 3762,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぉ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 5,
+          "ticks": 8981
+        },
+        "maxCoverage": 0.8510719610294799,
+        "longestFlightTicks": 2768,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 9,
+          "ticks": 8851
+        },
+        "maxCoverage": 0.8510719610294799,
+        "longestFlightTicks": 4379,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "お",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8577758052929932,
+        "longestFlightTicks": 3939,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8577758052929932,
+        "longestFlightTicks": 3939,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "か",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7960292033271426,
+        "longestFlightTicks": 3609,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.7960292033271426,
+        "longestFlightTicks": 3274,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "が",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.6883179320565878,
+        "longestFlightTicks": 2366,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.6883179320565878,
+        "longestFlightTicks": 3213,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "き",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4589
+        },
+        "maxCoverage": 0.7012568355246647,
+        "longestFlightTicks": 1217,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4589
+        },
+        "maxCoverage": 0.7368351831364393,
+        "longestFlightTicks": 1656,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぎ",
+    "components": 4,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.6259792574196974,
+        "longestFlightTicks": 3676,
+        "surfacesReached": 4,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.7641568261351704,
+        "longestFlightTicks": 3338,
+        "surfacesReached": 4,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "く",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2739
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1957,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2739
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3106,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぐ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 2,
+          "ticks": 5760
+        },
+        "maxCoverage": 0.7237593397755582,
+        "longestFlightTicks": 1433,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 2,
+          "ticks": 7743
+        },
+        "maxCoverage": 0.805891864256684,
+        "longestFlightTicks": 3183,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "け",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 8,
+          "ticks": 8920
+        },
+        "maxCoverage": 0.7619041425771691,
+        "longestFlightTicks": 4345,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.7945332684259626,
+        "longestFlightTicks": 4345,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "げ",
+    "components": 4,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7035514860485476,
+        "longestFlightTicks": 4340,
+        "surfacesReached": 4,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.6929382856413008,
+        "longestFlightTicks": 4340,
+        "surfacesReached": 4,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "こ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 10,
+          "ticks": 6916
+        },
+        "maxCoverage": 0.8615490710922085,
+        "longestFlightTicks": 1818,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 3,
+          "ticks": 8930
+        },
+        "maxCoverage": 0.8279690576455759,
+        "longestFlightTicks": 1874,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ご",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 1,
+          "ticks": 9196
+        },
+        "maxCoverage": 0.713283142120167,
+        "longestFlightTicks": 1143,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8125014883551832,
+        "longestFlightTicks": 3140,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "さ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7973850872341539,
+        "longestFlightTicks": 3056,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 9,
+          "ticks": 6674
+        },
+        "maxCoverage": 0.781789626669257,
+        "longestFlightTicks": 3499,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ざ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7086332379149642,
+        "longestFlightTicks": 2673,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 5,
+          "ticks": 8363
+        },
+        "maxCoverage": 0.8083142165471978,
+        "longestFlightTicks": 3122,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "し",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2849
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2818,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2849
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2236,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "じ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 2,
+          "ticks": 8380
+        },
+        "maxCoverage": 0.7348461724968767,
+        "longestFlightTicks": 2672,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8083251968565565,
+        "longestFlightTicks": 5243,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "す",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4408
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3406,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4408
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 9590,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ず",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.9077888148069866,
+        "longestFlightTicks": 6416,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.9077888148069866,
+        "longestFlightTicks": 6416,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "せ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5253
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 641,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5253
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2083,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぜ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8608795550152962,
+        "longestFlightTicks": 3622,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8608795550152962,
+        "longestFlightTicks": 2393,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "そ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4892
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2083,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4892
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 6143,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぞ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8427330651336518,
+        "longestFlightTicks": 4483,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8427330651336518,
+        "longestFlightTicks": 4799,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "た",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7430450166605159,
+        "longestFlightTicks": 2980,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 9,
+          "ticks": 6884
+        },
+        "maxCoverage": 0.7386940452123921,
+        "longestFlightTicks": 3440,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "だ",
+    "components": 5,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.647600973346758,
+        "longestFlightTicks": 2978,
+        "surfacesReached": 5,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.6849072962396359,
+        "longestFlightTicks": 4531,
+        "surfacesReached": 5,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ち",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5137
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 564,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5137
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2144,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぢ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8434074678430585,
+        "longestFlightTicks": 3000,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8374063697200779,
+        "longestFlightTicks": 3333,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "っ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3329
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1187,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3329
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4885,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "つ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3995
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3674,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3995
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 7510,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "づ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8131599298375941,
+        "longestFlightTicks": 9469,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.7843714760748168,
+        "longestFlightTicks": 9491,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "て",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4065
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1902,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4065
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1928,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "で",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4098
+        },
+        "maxCoverage": 0.7917682707130398,
+        "longestFlightTicks": 4186,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4098
+        },
+        "maxCoverage": 0.7917682707130398,
+        "longestFlightTicks": 4166,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "と",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3466
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1142,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3466
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1756,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ど",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 8,
+          "ticks": 8940
+        },
+        "maxCoverage": 0.7933806480650203,
+        "longestFlightTicks": 3881,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 9,
+          "ticks": 9319
+        },
+        "maxCoverage": 0.7933806480650203,
+        "longestFlightTicks": 4130,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "な",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7353060938668602,
+        "longestFlightTicks": 2818,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 6,
+          "ticks": 9018
+        },
+        "maxCoverage": 0.7304197543606645,
+        "longestFlightTicks": 1430,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "に",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8030538377813559,
+        "longestFlightTicks": 3705,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 2,
+          "ticks": 6350
+        },
+        "maxCoverage": 0.7229572911226527,
+        "longestFlightTicks": 3386,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぬ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5534
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 524,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5534
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1028,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ね",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5122
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 750,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5122
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 974,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "の",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1961
+        },
+        "maxCoverage": 0.7008830022075055,
+        "longestFlightTicks": 756,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1961
+        },
+        "maxCoverage": 0.7417218543046358,
+        "longestFlightTicks": 648,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "は",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7139433587231289,
+        "longestFlightTicks": 2466,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.7259077779948788,
+        "longestFlightTicks": 2466,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ば",
+    "components": 4,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.6356596513264308,
+        "longestFlightTicks": 2909,
+        "surfacesReached": 4,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.7137986045868181,
+        "longestFlightTicks": 2424,
+        "surfacesReached": 4,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぱ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.6139043155378988,
+        "longestFlightTicks": 3152,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 10,
+          "ticks": 9361
+        },
+        "maxCoverage": 0.7288583455305007,
+        "longestFlightTicks": 2176,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ひ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4486
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3710,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4486
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1931,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "び",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8449602585014706,
+        "longestFlightTicks": 3202,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.841362056094922,
+        "longestFlightTicks": 3202,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぴ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8694183828214871,
+        "longestFlightTicks": 3231,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8694183828214871,
+        "longestFlightTicks": 3883,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ふ",
+    "components": 4,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 10,
+          "ticks": 9514
+        },
+        "maxCoverage": 0.790597146642677,
+        "longestFlightTicks": 1832,
+        "surfacesReached": 4,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 7,
+          "ticks": 7635
+        },
+        "maxCoverage": 0.7785314190862337,
+        "longestFlightTicks": 2481,
+        "surfacesReached": 4,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぶ",
+    "components": 6,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7460000530822314,
+        "longestFlightTicks": 2461,
+        "surfacesReached": 6,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8106758143761769,
+        "longestFlightTicks": 2137,
+        "surfacesReached": 6,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぷ",
+    "components": 5,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 6,
+          "ticks": 9043
+        },
+        "maxCoverage": 0.775651285203377,
+        "longestFlightTicks": 2659,
+        "surfacesReached": 5,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.7902072932313923,
+        "longestFlightTicks": 2109,
+        "surfacesReached": 5,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "へ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3128
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 931,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3128
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 929,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "べ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 2,
+          "ticks": 8806
+        },
+        "maxCoverage": 0.8118591751899279,
+        "longestFlightTicks": 1307,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 2,
+          "ticks": 8805
+        },
+        "maxCoverage": 0.788627272173982,
+        "longestFlightTicks": 1305,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぺ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 12,
+          "ticks": 4449
+        },
+        "maxCoverage": 0.8431402512606427,
+        "longestFlightTicks": 3531,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 9,
+          "ticks": 8524
+        },
+        "maxCoverage": 0.7686439850843864,
+        "longestFlightTicks": 3863,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ほ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.6721664691082947,
+        "longestFlightTicks": 5037,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8263811634813075,
+        "longestFlightTicks": 5037,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぼ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.6916025213063439,
+        "longestFlightTicks": 2971,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.6737361259055796,
+        "longestFlightTicks": 2632,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぽ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.6720872902253817,
+        "longestFlightTicks": 1903,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.7190717188722687,
+        "longestFlightTicks": 4742,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ま",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5280
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 638,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5280
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1039,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "み",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5250
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2125,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5250
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1205,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "む",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 6,
+          "ticks": 8879
+        },
+        "maxCoverage": 0.835195668691578,
+        "longestFlightTicks": 5348,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.835195668691578,
+        "longestFlightTicks": 3066,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "め",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2233
+        },
+        "maxCoverage": 0.7199211045364892,
+        "longestFlightTicks": 989,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2233
+        },
+        "maxCoverage": 0.7130177514792899,
+        "longestFlightTicks": 7270,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "も",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4743
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 6519,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4743
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 6519,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゃ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8799727751003208,
+        "longestFlightTicks": 3600,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8799727751003208,
+        "longestFlightTicks": 3043,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "や",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4873
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1543,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4873
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4789,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゅ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1971
+        },
+        "maxCoverage": 0.7168539325842697,
+        "longestFlightTicks": 6469,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1971
+        },
+        "maxCoverage": 0.7168539325842697,
+        "longestFlightTicks": 9590,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゆ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2389
+        },
+        "maxCoverage": 0.7184014869888475,
+        "longestFlightTicks": 1899,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2389
+        },
+        "maxCoverage": 0.7184014869888475,
+        "longestFlightTicks": 7788,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ょ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2850
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4902,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2850
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 5973,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "よ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3478
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 965,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3478
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1043,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ら",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 1,
+          "ticks": 7537
+        },
+        "maxCoverage": 0.7724126670362553,
+        "longestFlightTicks": 584,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 9,
+          "ticks": 8640
+        },
+        "maxCoverage": 0.8241034600662918,
+        "longestFlightTicks": 6829,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "り",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4404
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2751,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4404
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 9590,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "る",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5797
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1308,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5797
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1155,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "れ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4850
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 755,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4850
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3670,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ろ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5429
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2268,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5429
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3737,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゎ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4050
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4135,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4050
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3956,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "わ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4827
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 921,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4827
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 5628,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゐ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2421
+        },
+        "maxCoverage": 0.729050279329609,
+        "longestFlightTicks": 2051,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2421
+        },
+        "maxCoverage": 0.729050279329609,
+        "longestFlightTicks": 2051,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゑ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 1,
+        "longestFlightTicks": 4538,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 1,
+        "longestFlightTicks": 8732,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "を",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5513
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 576,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5513
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1540,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ん",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3509
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 650,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3509
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 798,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゔ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 6,
+          "ticks": 9311
+        },
+        "maxCoverage": 0.7441110006048992,
+        "longestFlightTicks": 2391,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 6,
+          "ticks": 9311
+        },
+        "maxCoverage": 0.7441110006048992,
+        "longestFlightTicks": 3210,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゕ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7863427029233968,
+        "longestFlightTicks": 2297,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 2,
+          "ticks": 9490
+        },
+        "maxCoverage": 0.7863427029233968,
+        "longestFlightTicks": 1410,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゖ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 4,
+          "ticks": 8580
+        },
+        "maxCoverage": 0.7497120268600889,
+        "longestFlightTicks": 1860,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 8,
+          "ticks": 6940
+        },
+        "maxCoverage": 0.7112346421653454,
+        "longestFlightTicks": 4164,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ァ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 4,
+          "ticks": 7094
+        },
+        "maxCoverage": 0.7313107334459624,
+        "longestFlightTicks": 1928,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 10,
+          "ticks": 5278
+        },
+        "maxCoverage": 0.9160025418066934,
+        "longestFlightTicks": 5059,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ア",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 10,
+          "ticks": 8864
+        },
+        "maxCoverage": 0.8285574909080337,
+        "longestFlightTicks": 2032,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 2,
+          "ticks": 4105
+        },
+        "maxCoverage": 0.7052932762973719,
+        "longestFlightTicks": 779,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ィ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2819
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1063,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2819
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1719,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "イ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3333
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 639,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3333
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1007,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゥ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3945
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3984,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3945
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 9590,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ウ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4688
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4211,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4688
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 9590,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ェ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3678
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2125,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3678
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3681,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "エ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3857
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1896,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3857
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1914,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ォ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4444
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 6290,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4444
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 5965,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "オ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2242
+        },
+        "maxCoverage": 0.7000964320154291,
+        "longestFlightTicks": 4731,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2242
+        },
+        "maxCoverage": 0.7000964320154291,
+        "longestFlightTicks": 4110,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "カ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4406
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1479,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4406
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1682,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ガ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8295706765219735,
+        "longestFlightTicks": 2841,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8295706765219735,
+        "longestFlightTicks": 2841,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "キ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4729
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 649,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4729
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 695,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ギ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.9105646857511025,
+        "longestFlightTicks": 2385,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.9105646857511025,
+        "longestFlightTicks": 8696,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ク",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4290
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2631,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4290
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3258,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "グ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.9007073964608886,
+        "longestFlightTicks": 7112,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.9007073964608886,
+        "longestFlightTicks": 7112,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ケ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3919
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 6985,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3919
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4535,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゲ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7962503848899182,
+        "longestFlightTicks": 3660,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.7962503848899182,
+        "longestFlightTicks": 3697,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "コ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4536
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1277,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4536
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2790,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゴ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.9028550966152908,
+        "longestFlightTicks": 5969,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.9028550966152908,
+        "longestFlightTicks": 1896,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "サ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2187
+        },
+        "maxCoverage": 0.7002967359050445,
+        "longestFlightTicks": 1892,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2187
+        },
+        "maxCoverage": 0.7002967359050445,
+        "longestFlightTicks": 9590,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ザ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 5,
+          "ticks": 7789
+        },
+        "maxCoverage": 0.8409235947464107,
+        "longestFlightTicks": 3318,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8409235947464107,
+        "longestFlightTicks": 4798,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "シ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 4,
+          "ticks": 9015
+        },
+        "maxCoverage": 0.7319105703964867,
+        "longestFlightTicks": 2435,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 5,
+          "ticks": 6184
+        },
+        "maxCoverage": 0.8100848026749757,
+        "longestFlightTicks": 4033,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ジ",
+    "components": 5,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 6,
+          "ticks": 6491
+        },
+        "maxCoverage": 0.7662277372294899,
+        "longestFlightTicks": 2936,
+        "surfacesReached": 5,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 9,
+          "ticks": 7376
+        },
+        "maxCoverage": 0.7476904906335772,
+        "longestFlightTicks": 2936,
+        "surfacesReached": 5,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ス",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2040
+        },
+        "maxCoverage": 0.7374301675977654,
+        "longestFlightTicks": 568,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2040
+        },
+        "maxCoverage": 0.7374301675977654,
+        "longestFlightTicks": 8825,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ズ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.9000957099443497,
+        "longestFlightTicks": 3107,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.9000957099443497,
+        "longestFlightTicks": 2447,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "セ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4350
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2637,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4350
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2636,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゼ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.829582640507933,
+        "longestFlightTicks": 2834,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.829582640507933,
+        "longestFlightTicks": 4103,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ソ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8841774312581513,
+        "longestFlightTicks": 4354,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 2,
+          "ticks": 8451
+        },
+        "maxCoverage": 0.7132869869175131,
+        "longestFlightTicks": 3764,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゾ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.812192297911858,
+        "longestFlightTicks": 3303,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8517659299238035,
+        "longestFlightTicks": 3367,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "タ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5140
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2642,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5140
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3249,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ダ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.9130281917635734,
+        "longestFlightTicks": 5243,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.9130281917635734,
+        "longestFlightTicks": 5243,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "チ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4834
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2638,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4834
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3226,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヂ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8350794844548868,
+        "longestFlightTicks": 4039,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 11,
+          "ticks": 7477
+        },
+        "maxCoverage": 0.8350794844548868,
+        "longestFlightTicks": 4577,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ッ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8493516123739963,
+        "longestFlightTicks": 2716,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 1,
+          "ticks": 9241
+        },
+        "maxCoverage": 0.8653161487397978,
+        "longestFlightTicks": 1598,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ツ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7313738340752235,
+        "longestFlightTicks": 4653,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 2,
+          "ticks": 7088
+        },
+        "maxCoverage": 0.7923308059082631,
+        "longestFlightTicks": 930,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヅ",
+    "components": 5,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 2,
+          "ticks": 8037
+        },
+        "maxCoverage": 0.7719803554525287,
+        "longestFlightTicks": 1997,
+        "surfacesReached": 5,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 1,
+          "ticks": 9593
+        },
+        "maxCoverage": 0.7925979622821169,
+        "longestFlightTicks": 1437,
+        "surfacesReached": 5,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "テ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7173496314331482,
+        "longestFlightTicks": 5278,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 11,
+          "ticks": 9510
+        },
+        "maxCoverage": 0.8319335224746255,
+        "longestFlightTicks": 4171,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "デ",
+    "components": 4,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.6961408359783101,
+        "longestFlightTicks": 1975,
+        "surfacesReached": 4,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.7165748381040452,
+        "longestFlightTicks": 3421,
+        "surfacesReached": 4,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ト",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2627
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 643,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2627
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2316,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ド",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 1,
+          "ticks": 6937
+        },
+        "maxCoverage": 0.7261649894715921,
+        "longestFlightTicks": 750,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 9,
+          "ticks": 5126
+        },
+        "maxCoverage": 0.8597199093738302,
+        "longestFlightTicks": 3081,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ナ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3768
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2617,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3768
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4522,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ニ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 1,
+          "ticks": 8011
+        },
+        "maxCoverage": 0.7906039351244524,
+        "longestFlightTicks": 1088,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.7777066326440693,
+        "longestFlightTicks": 2446,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヌ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4939
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2649,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4939
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3202,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ネ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4582
+        },
+        "maxCoverage": 0.828938694078353,
+        "longestFlightTicks": 678,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4582
+        },
+        "maxCoverage": 0.828938694078353,
+        "longestFlightTicks": 1042,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ノ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2340
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3096,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2340
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3116,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ハ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 7,
+          "ticks": 5957
+        },
+        "maxCoverage": 0.7691428750423257,
+        "longestFlightTicks": 3319,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 10,
+          "ticks": 8013
+        },
+        "maxCoverage": 0.8992409589627419,
+        "longestFlightTicks": 3270,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "バ",
+    "components": 4,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 5,
+          "ticks": 7184
+        },
+        "maxCoverage": 0.7133605174201979,
+        "longestFlightTicks": 2577,
+        "surfacesReached": 4,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8921225939808766,
+        "longestFlightTicks": 2219,
+        "surfacesReached": 4,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "パ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7559561139678841,
+        "longestFlightTicks": 1992,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 3,
+          "ticks": 7507
+        },
+        "maxCoverage": 0.7089227001654488,
+        "longestFlightTicks": 1430,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヒ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3490
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1134,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3490
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1536,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ビ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 1,
+          "ticks": 6319
+        },
+        "maxCoverage": 0.8014870456045942,
+        "longestFlightTicks": 1148,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 11,
+          "ticks": 8830
+        },
+        "maxCoverage": 0.8669524463003312,
+        "longestFlightTicks": 3567,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ピ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4679
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2605,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4679
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1364,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "フ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3502
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4552,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3502
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3236,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ブ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 6,
+          "ticks": 7488
+        },
+        "maxCoverage": 0.8850371609823032,
+        "longestFlightTicks": 6383,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 6,
+          "ticks": 6455
+        },
+        "maxCoverage": 0.8850371609823032,
+        "longestFlightTicks": 3333,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "プ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4369
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4070,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4369
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1969,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヘ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3085
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2021,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3085
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1475,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ベ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 6,
+          "ticks": 8059
+        },
+        "maxCoverage": 0.8111901139860501,
+        "longestFlightTicks": 3347,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 6,
+          "ticks": 8059
+        },
+        "maxCoverage": 0.8111901139860501,
+        "longestFlightTicks": 2657,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ペ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 6,
+          "ticks": 5336
+        },
+        "maxCoverage": 0.7670490341396392,
+        "longestFlightTicks": 2673,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 6,
+          "ticks": 5336
+        },
+        "maxCoverage": 0.7670490341396392,
+        "longestFlightTicks": 2673,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ホ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.6716588421894006,
+        "longestFlightTicks": 3946,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8224994684969601,
+        "longestFlightTicks": 3946,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ボ",
+    "components": 5,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.5824080526226281,
+        "longestFlightTicks": 2481,
+        "surfacesReached": 5,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 2,
+          "ticks": 8893
+        },
+        "maxCoverage": 0.7114574059164885,
+        "longestFlightTicks": 2841,
+        "surfacesReached": 5,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ポ",
+    "components": 4,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.6115427456293449,
+        "longestFlightTicks": 2481,
+        "surfacesReached": 4,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 2,
+          "ticks": 8905
+        },
+        "maxCoverage": 0.7437230239531789,
+        "longestFlightTicks": 4091,
+        "surfacesReached": 4,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "マ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1966
+        },
+        "maxCoverage": 0.7202718006795017,
+        "longestFlightTicks": 8361,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1966
+        },
+        "maxCoverage": 0.7202718006795017,
+        "longestFlightTicks": 9217,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ミ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 8,
+          "ticks": 5864
+        },
+        "maxCoverage": 0.864184695837772,
+        "longestFlightTicks": 2708,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 5,
+          "ticks": 8887
+        },
+        "maxCoverage": 0.8211893829883234,
+        "longestFlightTicks": 1886,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ム",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3912
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 742,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3912
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2271,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "メ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3718
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 5303,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3718
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1388,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "モ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4513
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4842,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4513
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4842,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ャ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3231
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1952,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3231
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 817,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヤ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3898
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 764,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3898
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 5942,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ュ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3462
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2398,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3462
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 9590,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ユ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2076
+        },
+        "maxCoverage": 0.7584650112866818,
+        "longestFlightTicks": 3381,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2076
+        },
+        "maxCoverage": 0.7584650112866818,
+        "longestFlightTicks": 9237,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ョ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4903
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 9144,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4903
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4727,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヨ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5953
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3346,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5953
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2896,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ラ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7841789071746312,
+        "longestFlightTicks": 4126,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 10,
+          "ticks": 8559
+        },
+        "maxCoverage": 0.7753862172108154,
+        "longestFlightTicks": 4126,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "リ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 7,
+          "ticks": 9303
+        },
+        "maxCoverage": 0.9436265775353981,
+        "longestFlightTicks": 5801,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8142239486961985,
+        "longestFlightTicks": 4244,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ル",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8572856812179355,
+        "longestFlightTicks": 3406,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.7393049025061953,
+        "longestFlightTicks": 4743,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "レ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2860
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4154,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2860
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2212,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ロ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2633
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1216,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2633
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3314,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヮ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1647
+        },
+        "maxCoverage": 0.7212449255751014,
+        "longestFlightTicks": 4891,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1647
+        },
+        "maxCoverage": 0.7212449255751014,
+        "longestFlightTicks": 9590,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ワ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1971
+        },
+        "maxCoverage": 0.725,
+        "longestFlightTicks": 1908,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1971
+        },
+        "maxCoverage": 0.725,
+        "longestFlightTicks": 4498,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヰ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4411
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1845,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4411
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 603,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヱ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 6,
+          "ticks": 5996
+        },
+        "maxCoverage": 0.7508923583731064,
+        "longestFlightTicks": 1907,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 6,
+          "ticks": 3936
+        },
+        "maxCoverage": 0.7934444060737573,
+        "longestFlightTicks": 1688,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヲ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2319
+        },
+        "maxCoverage": 0.7485029940119761,
+        "longestFlightTicks": 4552,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2319
+        },
+        "maxCoverage": 0.7485029940119761,
+        "longestFlightTicks": 3256,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ン",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.9104211731406764,
+        "longestFlightTicks": 3358,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.701398023599615,
+        "longestFlightTicks": 2440,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヴ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8106934035642935,
+        "longestFlightTicks": 6845,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8106934035642935,
+        "longestFlightTicks": 4235,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヵ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3683
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1252,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3683
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 8994,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヶ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3310
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3789,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3310
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 7489,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヷ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8161014337568684,
+        "longestFlightTicks": 7967,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 11,
+          "ticks": 7813
+        },
+        "maxCoverage": 0.8161014337568684,
+        "longestFlightTicks": 7967,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヸ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 6,
+          "ticks": 9446
+        },
+        "maxCoverage": 0.8291478240010602,
+        "longestFlightTicks": 3239,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 3,
+          "ticks": 9500
+        },
+        "maxCoverage": 0.8291478240010602,
+        "longestFlightTicks": 3239,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヹ",
+    "components": 4,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 6,
+          "ticks": 9132
+        },
+        "maxCoverage": 0.77000600187234,
+        "longestFlightTicks": 1887,
+        "surfacesReached": 4,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.7786032396075061,
+        "longestFlightTicks": 3163,
+        "surfacesReached": 4,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヺ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.9159762687391483,
+        "longestFlightTicks": 5820,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 1,
+          "ticks": 9166
+        },
+        "maxCoverage": 0.9159762687391483,
+        "longestFlightTicks": 1969,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ー",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2005
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 636,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2005
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1020,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "A",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2489
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1859,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2489
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 9590,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "B",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2404
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1428,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2404
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 5185,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "C",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2848
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 5748,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2848
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1177,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "D",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2286
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2796,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2286
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 9590,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "E",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3256
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3403,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3256
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 9590,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "F",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2822
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1762,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2822
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 5551,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "G",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3464
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 6811,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3464
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 6876,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "H",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3955
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1525,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3955
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1087,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "I",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1834
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 625,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1834
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1419,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "J",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2504
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2265,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2504
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 645,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "K",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3786
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 726,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3786
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2532,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "L",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2249
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2959,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2249
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2944,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "M",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5142
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1883,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5142
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 9590,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "N",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4586
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3896,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4586
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 9590,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "O",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2376
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2498,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2376
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4577,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "P",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2312
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3218,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2312
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1587,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "Q",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3009
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 625,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3009
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1996,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "R",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2802
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1855,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2802
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 5072,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "S",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3491
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 8025,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3491
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 8025,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "T",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2829
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 667,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2829
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 757,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "U",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1797
+        },
+        "maxCoverage": 0.7311557788944724,
+        "longestFlightTicks": 3685,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1797
+        },
+        "maxCoverage": 0.7311557788944724,
+        "longestFlightTicks": 2893,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "V",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1598
+        },
+        "maxCoverage": 0.7053206002728514,
+        "longestFlightTicks": 662,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1598
+        },
+        "maxCoverage": 0.7053206002728514,
+        "longestFlightTicks": 2698,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "W",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 6523
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1196,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 6523
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3913,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "X",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3662
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 778,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3662
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4628,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "Y",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3186
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 671,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3186
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 6055,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "Z",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3448
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 5660,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3448
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1150,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "a",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2617
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1430,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2617
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 5632,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "b",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2664
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2807,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2664
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2843,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "c",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2175
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2142,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2175
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2142,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "d",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2758
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2293,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2758
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3086,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "e",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2259
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3851,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2259
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2334,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "f",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2414
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3984,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2414
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3099,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "g",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2836
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3785,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2836
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4361,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "h",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3017
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 6536,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3017
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 5074,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "i",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 2,
+          "ticks": 8791
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2884,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 1,
+          "ticks": 4251
+        },
+        "maxCoverage": 0.80897523568996,
+        "longestFlightTicks": 1118,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "j",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 1,
+          "ticks": 9048
+        },
+        "maxCoverage": 0.7860321477962696,
+        "longestFlightTicks": 956,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 2,
+          "ticks": 7994
+        },
+        "maxCoverage": 0.7860321477962696,
+        "longestFlightTicks": 5294,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "k",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2995
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1849,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2995
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4284,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "l",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2058
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1097,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2058
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1167,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "m",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4028
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2766,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4028
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 6301,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "n",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2692
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4329,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2692
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 9590,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "o",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1850
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4502,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1850
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1254,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "p",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2450
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2390,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2450
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4874,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "q",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2549
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2323,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2549
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2320,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "r",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1980
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1136,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1980
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 9590,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "s",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2693
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1709,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2693
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4629,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "t",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2341
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 6871,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2341
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 9104,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "u",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3386
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1632,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3386
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2653,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "v",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1245
+        },
+        "maxCoverage": 0.7920277296360485,
+        "longestFlightTicks": 2330,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1245
+        },
+        "maxCoverage": 0.7001733102253033,
+        "longestFlightTicks": 3969,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "w",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5067
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 8501,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5067
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3732,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "x",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2892
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4640,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2892
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 4992,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "y",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3519
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1705,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3519
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1905,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "z",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2650
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3212,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2650
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 9590,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "0",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2138
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3030,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2138
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1978,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "1",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2637
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 6689,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2637
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 9590,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "2",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3094
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1692,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3094
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 5951,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "3",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3651
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2170,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3651
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1597,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "4",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2512
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 733,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2512
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1929,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "5",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3669
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 779,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3669
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2834,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "6",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2654
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 5701,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2654
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2126,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "7",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2852
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 723,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2852
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 3089,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "8",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2366
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 5518,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2366
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 2822,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "9",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3099
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 1514,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3099
+        },
+        "maxCoverage": 1,
+        "longestFlightTicks": 483,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "※",
+    "components": 5,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.6729464999869059,
+        "longestFlightTicks": 3537,
+        "surfacesReached": 4,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.6729464999869059,
+        "longestFlightTicks": 3531,
+        "surfacesReached": 4,
+        "nonFinite": false
+      }
+    }
+  }
+]

@@ -1,0 +1,21 @@
+name = "mojibashiri-operator"
+main = "worker.mjs"
+compatibility_date = "2026-12-06"
+keep_vars = true
+workers_dev = true
+preview_urls = false
+
+[vars]
+OPERATOR_ONLY = "true"
+RANKING_PAUSED = "true"
+
+[limits]
+cpu_ms = 100
+
+[observability]
+enabled = true
+
+[[ratelimits]]
+name = "OPERATOR_LIMIT"
+namespace_id = "3807"
+simple = { limit = 30, period = 60 }

@@ -1,0 +1,5555 @@
+[
+  {
+    "letter": "ぁ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4267
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4267
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "あ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5142
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5142
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぃ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 1,
+          "ticks": 4191
+        },
+        "maxCoverage": 0.7192117575302895,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 1,
+          "ticks": 4191
+        },
+        "maxCoverage": 0.7192117575302895,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "い",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 2,
+          "ticks": 8849
+        },
+        "maxCoverage": 0.792278501167741,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 1,
+          "ticks": 6247
+        },
+        "maxCoverage": 0.7459049476511443,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぅ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 6,
+          "ticks": 5993
+        },
+        "maxCoverage": 0.8386046923427662,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 1,
+          "ticks": 7742
+        },
+        "maxCoverage": 0.8684119197062851,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "う",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 1,
+          "ticks": 8981
+        },
+        "maxCoverage": 0.7178385299921702,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.9185178175906552,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぇ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 9,
+          "ticks": 7665
+        },
+        "maxCoverage": 0.8292121366134948,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 9,
+          "ticks": 9037
+        },
+        "maxCoverage": 0.7703458399268486,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "え",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 5,
+          "ticks": 9113
+        },
+        "maxCoverage": 0.7778555653398812,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 5,
+          "ticks": 7613
+        },
+        "maxCoverage": 0.7778555653398812,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぉ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 9,
+          "ticks": 8570
+        },
+        "maxCoverage": 0.8510719610294799,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 1,
+          "ticks": 9047
+        },
+        "maxCoverage": 0.8510719610294799,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "お",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8577758052929932,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 6,
+          "ticks": 9447
+        },
+        "maxCoverage": 0.8696986050923239,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "か",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7960292033271426,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.7960292033271426,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "が",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.6883179320565878,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.6883179320565878,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "き",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4172
+        },
+        "maxCoverage": 0.7012568355246647,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4172
+        },
+        "maxCoverage": 0.7515486075694475,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぎ",
+    "components": 4,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7468097949593613,
+        "surfacesReached": 4,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.6814938192260076,
+        "surfacesReached": 4,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "く",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2490
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2490
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぐ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 1,
+          "ticks": 9513
+        },
+        "maxCoverage": 0.8090918602929246,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 2,
+          "ticks": 9547
+        },
+        "maxCoverage": 0.7670670346633998,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "け",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8192244168908996,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 9,
+          "ticks": 8176
+        },
+        "maxCoverage": 0.7028215876444883,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "げ",
+    "components": 4,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 1,
+          "ticks": 9221
+        },
+        "maxCoverage": 0.7010466715607286,
+        "surfacesReached": 4,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 10,
+          "ticks": 9052
+        },
+        "maxCoverage": 0.8106808434036606,
+        "surfacesReached": 4,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "こ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 1,
+          "ticks": 8991
+        },
+        "maxCoverage": 0.7594180393573197,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 1,
+          "ticks": 8991
+        },
+        "maxCoverage": 0.7594180393573197,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ご",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 9,
+          "ticks": 6969
+        },
+        "maxCoverage": 0.8069595361791526,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 11,
+          "ticks": 8181
+        },
+        "maxCoverage": 0.9028092377551271,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "さ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 4,
+          "ticks": 9214
+        },
+        "maxCoverage": 0.7025703947179227,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 3,
+          "ticks": 9558
+        },
+        "maxCoverage": 0.7200932379374768,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ざ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 2,
+          "ticks": 8136
+        },
+        "maxCoverage": 0.723166225558045,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 12,
+          "ticks": 8809
+        },
+        "maxCoverage": 0.8029651494204862,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "し",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2590
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2590
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "じ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 1,
+          "ticks": 8857
+        },
+        "maxCoverage": 0.8903528196917995,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 2,
+          "ticks": 7509
+        },
+        "maxCoverage": 0.8223652315350485,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "す",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4008
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4008
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ず",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.9077888148069866,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.9077888148069866,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "せ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4776
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4776
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぜ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 8,
+          "ticks": 6483
+        },
+        "maxCoverage": 0.8608795550152962,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8608795550152962,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "そ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4447
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4447
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぞ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8427330651336518,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8427330651336518,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "た",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8238090186813641,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 3,
+          "ticks": 6747
+        },
+        "maxCoverage": 0.8055530084443536,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "だ",
+    "components": 5,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 2,
+          "ticks": 7801
+        },
+        "maxCoverage": 0.7099419259190515,
+        "surfacesReached": 5,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.7443534980173783,
+        "surfacesReached": 5,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ち",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4670
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4670
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぢ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8374063697200779,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8374063697200779,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "っ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3027
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3027
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "つ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3632
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3632
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "づ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7843714760748168,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 7,
+          "ticks": 7576
+        },
+        "maxCoverage": 0.7843714760748168,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "て",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3695
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3695
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "で",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3725
+        },
+        "maxCoverage": 0.7917682707130398,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3725
+        },
+        "maxCoverage": 0.7917682707130398,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "と",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3151
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3151
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ど",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 12,
+          "ticks": 8895
+        },
+        "maxCoverage": 0.8925537943566866,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 12,
+          "ticks": 6744
+        },
+        "maxCoverage": 0.7933806480650203,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "な",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 6,
+          "ticks": 9144
+        },
+        "maxCoverage": 0.7377568795384085,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 6,
+          "ticks": 9365
+        },
+        "maxCoverage": 0.7428386298321733,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "に",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 6,
+          "ticks": 6330
+        },
+        "maxCoverage": 0.8229106175391596,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 6,
+          "ticks": 6625
+        },
+        "maxCoverage": 0.8312830385783594,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぬ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5031
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5031
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ね",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4656
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4656
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "の",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1783
+        },
+        "maxCoverage": 0.7008830022075055,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1783
+        },
+        "maxCoverage": 0.7008830022075055,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "は",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.691649595871202,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 8,
+          "ticks": 9483
+        },
+        "maxCoverage": 0.7402572154837103,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ば",
+    "components": 4,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.6198247775947601,
+        "surfacesReached": 4,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.6411981580842975,
+        "surfacesReached": 4,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぱ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.6771200365305798,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.684950335266051,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ひ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4078
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4078
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "び",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 3,
+          "ticks": 7264
+        },
+        "maxCoverage": 0.841362056094922,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 12,
+          "ticks": 9545
+        },
+        "maxCoverage": 0.841362056094922,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぴ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 3,
+          "ticks": 9443
+        },
+        "maxCoverage": 0.8694183828214871,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8694183828214871,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ふ",
+    "components": 4,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 11,
+          "ticks": 7233
+        },
+        "maxCoverage": 0.9346153799638721,
+        "surfacesReached": 4,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 10,
+          "ticks": 9538
+        },
+        "maxCoverage": 0.8608755644397393,
+        "surfacesReached": 4,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぶ",
+    "components": 6,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 3,
+          "ticks": 6974
+        },
+        "maxCoverage": 0.7273152912312334,
+        "surfacesReached": 6,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 1,
+          "ticks": 8928
+        },
+        "maxCoverage": 0.7717091475206077,
+        "surfacesReached": 6,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぷ",
+    "components": 5,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8701608427972733,
+        "surfacesReached": 5,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 1,
+          "ticks": 8166
+        },
+        "maxCoverage": 0.7723575074878611,
+        "surfacesReached": 5,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "へ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2844
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2844
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "べ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 3,
+          "ticks": 6205
+        },
+        "maxCoverage": 0.7921814538462324,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 8,
+          "ticks": 7761
+        },
+        "maxCoverage": 0.8567719942176019,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぺ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 10,
+          "ticks": 6748
+        },
+        "maxCoverage": 0.7745739801286049,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 3,
+          "ticks": 4154
+        },
+        "maxCoverage": 0.8054185751776504,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ほ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.680087913570592,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.7248103686852482,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぼ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.6208690831837025,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.6942943388453846,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ぽ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7136836911387519,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.6720872902253817,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ま",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4800
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4800
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "み",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4772
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4772
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "む",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.835195668691578,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 11,
+          "ticks": 6296
+        },
+        "maxCoverage": 0.835195668691578,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "め",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2030
+        },
+        "maxCoverage": 0.7130177514792899,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2030
+        },
+        "maxCoverage": 0.7130177514792899,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "も",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4311
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4311
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゃ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8799727751003208,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8799727751003208,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "や",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4430
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4430
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゅ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1792
+        },
+        "maxCoverage": 0.7168539325842697,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1792
+        },
+        "maxCoverage": 0.7168539325842697,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゆ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2172
+        },
+        "maxCoverage": 0.7184014869888475,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2172
+        },
+        "maxCoverage": 0.7184014869888475,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ょ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2591
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2591
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "よ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3162
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3162
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ら",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7877571959234704,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 8,
+          "ticks": 8479
+        },
+        "maxCoverage": 0.8632753971224837,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "り",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4004
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4004
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "る",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5270
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5270
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "れ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4409
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4409
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ろ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4936
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4936
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゎ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3682
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3682
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "わ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4388
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4388
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゐ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2201
+        },
+        "maxCoverage": 0.729050279329609,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2201
+        },
+        "maxCoverage": 0.729050279329609,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゑ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 6686
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 6686
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "を",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5012
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5012
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ん",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3190
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3190
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゔ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 9,
+          "ticks": 8573
+        },
+        "maxCoverage": 0.8126706164030975,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 9,
+          "ticks": 8481
+        },
+        "maxCoverage": 0.7314176468345781,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゕ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 6,
+          "ticks": 5727
+        },
+        "maxCoverage": 0.7863427029233968,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 7,
+          "ticks": 9433
+        },
+        "maxCoverage": 0.7863427029233968,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゖ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 3,
+          "ticks": 8985
+        },
+        "maxCoverage": 0.8171004959441174,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 3,
+          "ticks": 7089
+        },
+        "maxCoverage": 0.7015695878804203,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ァ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 2,
+          "ticks": 8120
+        },
+        "maxCoverage": 0.8862946142455476,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 2,
+          "ticks": 5127
+        },
+        "maxCoverage": 0.8979592314220326,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ア",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 5,
+          "ticks": 9551
+        },
+        "maxCoverage": 0.7402647676058033,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 9,
+          "ticks": 5087
+        },
+        "maxCoverage": 0.9279574023688275,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ィ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2563
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2563
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "イ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3030
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3030
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゥ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3586
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3586
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ウ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4262
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4262
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ェ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3343
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3343
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "エ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3506
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3506
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ォ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4040
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4040
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "オ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2038
+        },
+        "maxCoverage": 0.7000964320154291,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2038
+        },
+        "maxCoverage": 0.7000964320154291,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "カ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4005
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4005
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ガ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8295706765219735,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8295706765219735,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "キ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4299
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4299
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ギ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.9105646857511025,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 2,
+          "ticks": 9109
+        },
+        "maxCoverage": 0.9105646857511025,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ク",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3900
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3900
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "グ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.9007073964608886,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.9007073964608886,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ケ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3562
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3562
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゲ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 8,
+          "ticks": 8374
+        },
+        "maxCoverage": 0.7962503848899182,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8597620480513029,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "コ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4124
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4124
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゴ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.9028550966152908,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.9131448274638418,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "サ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1988
+        },
+        "maxCoverage": 0.7002967359050445,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1988
+        },
+        "maxCoverage": 0.7002967359050445,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ザ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8409235947464107,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.862329429333589,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "シ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8124247516884086,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 1,
+          "ticks": 8197
+        },
+        "maxCoverage": 0.789688529818023,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ジ",
+    "components": 5,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 11,
+          "ticks": 6639
+        },
+        "maxCoverage": 0.915237786808564,
+        "surfacesReached": 5,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 6,
+          "ticks": 7082
+        },
+        "maxCoverage": 0.7420489949900323,
+        "surfacesReached": 5,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ス",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1855
+        },
+        "maxCoverage": 0.7374301675977654,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1855
+        },
+        "maxCoverage": 0.7374301675977654,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ズ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.9000957099443497,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.9000957099443497,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "セ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3954
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3954
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゼ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.829582640507933,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 6,
+          "ticks": 9319
+        },
+        "maxCoverage": 0.829582640507933,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ソ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8530884496245683,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.704761770962833,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ゾ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 10,
+          "ticks": 6638
+        },
+        "maxCoverage": 0.8154666555492329,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 5,
+          "ticks": 7503
+        },
+        "maxCoverage": 0.7361249865606607,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "タ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4673
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4673
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ダ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.9130281917635734,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.9130281917635734,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "チ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4394
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4394
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヂ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 6,
+          "ticks": 7408
+        },
+        "maxCoverage": 0.8350794844548868,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8593535740045799,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ッ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 4,
+          "ticks": 8563
+        },
+        "maxCoverage": 0.7134635155793977,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 3,
+          "ticks": 6936
+        },
+        "maxCoverage": 0.7213620633144584,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ツ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 4,
+          "ticks": 9011
+        },
+        "maxCoverage": 0.81717874991893,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 5,
+          "ticks": 8128
+        },
+        "maxCoverage": 0.9130642098821291,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヅ",
+    "components": 5,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 6,
+          "ticks": 6404
+        },
+        "maxCoverage": 0.7031671182533694,
+        "surfacesReached": 5,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.9219004071669734,
+        "surfacesReached": 5,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "テ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 6,
+          "ticks": 8594
+        },
+        "maxCoverage": 0.7132770902493212,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.7515594479788089,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "デ",
+    "components": 4,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 11,
+          "ticks": 9324
+        },
+        "maxCoverage": 0.7724525988394728,
+        "surfacesReached": 4,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 11,
+          "ticks": 8478
+        },
+        "maxCoverage": 0.7232587968943971,
+        "surfacesReached": 4,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ト",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2388
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2388
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ド",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 1,
+          "ticks": 8551
+        },
+        "maxCoverage": 0.7261649894715921,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 1,
+          "ticks": 7959
+        },
+        "maxCoverage": 0.8186205495912795,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ナ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3425
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3425
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ニ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 4,
+          "ticks": 9168
+        },
+        "maxCoverage": 0.756055168459675,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 3,
+          "ticks": 9028
+        },
+        "maxCoverage": 0.9004091886567518,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヌ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4490
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4490
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ネ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4166
+        },
+        "maxCoverage": 0.828938694078353,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4166
+        },
+        "maxCoverage": 0.828938694078353,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ノ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2127
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2127
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ハ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 3,
+          "ticks": 9073
+        },
+        "maxCoverage": 0.733362641062871,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 3,
+          "ticks": 6539
+        },
+        "maxCoverage": 0.7283014881709492,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "バ",
+    "components": 4,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 3,
+          "ticks": 9361
+        },
+        "maxCoverage": 0.7743376751695598,
+        "surfacesReached": 4,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 6,
+          "ticks": 8464
+        },
+        "maxCoverage": 0.7252670205294263,
+        "surfacesReached": 4,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "パ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 3,
+          "ticks": 9462
+        },
+        "maxCoverage": 0.727785994797764,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 2,
+          "ticks": 7797
+        },
+        "maxCoverage": 0.9371649026819238,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヒ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3173
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3173
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ビ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 2,
+          "ticks": 9502
+        },
+        "maxCoverage": 0.8014870456045942,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 1,
+          "ticks": 6053
+        },
+        "maxCoverage": 0.8014870456045942,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ピ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4253
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4253
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "フ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3184
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3184
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ブ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 8,
+          "ticks": 5467
+        },
+        "maxCoverage": 0.8850371609823032,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.8850371609823032,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "プ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3972
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3972
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヘ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2805
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2805
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ベ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 2,
+          "ticks": 7818
+        },
+        "maxCoverage": 0.743232818215336,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 2,
+          "ticks": 5078
+        },
+        "maxCoverage": 0.7536708847343926,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ペ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 3,
+          "ticks": 3798
+        },
+        "maxCoverage": 0.7670490341396392,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 1,
+          "ticks": 7934
+        },
+        "maxCoverage": 0.7866799000134228,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ホ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7466527770669381,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 8,
+          "ticks": 9124
+        },
+        "maxCoverage": 0.7799908709520798,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ボ",
+    "components": 5,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7394712260931966,
+        "surfacesReached": 4,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 1,
+          "ticks": 9047
+        },
+        "maxCoverage": 0.7512577002097774,
+        "surfacesReached": 4,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ポ",
+    "components": 4,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.6945167745201529,
+        "surfacesReached": 4,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 10,
+          "ticks": 8506
+        },
+        "maxCoverage": 0.7802213690840237,
+        "surfacesReached": 4,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "マ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1788
+        },
+        "maxCoverage": 0.7202718006795017,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1788
+        },
+        "maxCoverage": 0.7202718006795017,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ミ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 2,
+          "ticks": 4123
+        },
+        "maxCoverage": 0.7021346633378894,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 8,
+          "ticks": 6338
+        },
+        "maxCoverage": 0.8904370219380423,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ム",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3557
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3557
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "メ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3380
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3380
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "モ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4103
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4103
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ャ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2937
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2937
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヤ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3543
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3543
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ュ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3147
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3147
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ユ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1887
+        },
+        "maxCoverage": 0.7573363431151242,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1887
+        },
+        "maxCoverage": 0.7573363431151242,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ョ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4458
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4458
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヨ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5411
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5411
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ラ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 12,
+          "ticks": 8189
+        },
+        "maxCoverage": 0.8013159224989861,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 5,
+          "ticks": 7947
+        },
+        "maxCoverage": 0.7873606280044766,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "リ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 2,
+          "ticks": 7612
+        },
+        "maxCoverage": 0.7921621703178524,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 7,
+          "ticks": 9143
+        },
+        "maxCoverage": 0.8088474283604983,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ル",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8811117016769942,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.7561982356950698,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "レ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2600
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2600
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ロ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2393
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2393
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヮ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1497
+        },
+        "maxCoverage": 0.7212449255751014,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1497
+        },
+        "maxCoverage": 0.7212449255751014,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ワ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1792
+        },
+        "maxCoverage": 0.725,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1792
+        },
+        "maxCoverage": 0.725,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヰ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4010
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4010
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヱ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 9,
+          "ticks": 5705
+        },
+        "maxCoverage": 0.854610387505443,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 9,
+          "ticks": 8331
+        },
+        "maxCoverage": 0.771281167216672,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヲ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2108
+        },
+        "maxCoverage": 0.7485029940119761,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2108
+        },
+        "maxCoverage": 0.7485029940119761,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ン",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 2,
+          "ticks": 9552
+        },
+        "maxCoverage": 0.7070757567132683,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.6995679811870991,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヴ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 8,
+          "ticks": 7320
+        },
+        "maxCoverage": 0.8106934035642935,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 11,
+          "ticks": 7823
+        },
+        "maxCoverage": 0.8609293063499056,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヵ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3349
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3349
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヶ",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3009
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3009
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヷ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 6,
+          "ticks": 6895
+        },
+        "maxCoverage": 0.8161014337568684,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 6,
+          "ticks": 7500
+        },
+        "maxCoverage": 0.8161014337568684,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヸ",
+    "components": 3,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.8291478240010602,
+        "surfacesReached": 3,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 7,
+          "ticks": 9419
+        },
+        "maxCoverage": 0.8291478240010602,
+        "surfacesReached": 3,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヹ",
+    "components": 4,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7410183854025074,
+        "surfacesReached": 4,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.7882818450532391,
+        "surfacesReached": 4,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ヺ",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 8,
+          "ticks": 9097
+        },
+        "maxCoverage": 0.9159762687391483,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 7,
+          "ticks": 9278
+        },
+        "maxCoverage": 0.9159762687391483,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "ー",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1823
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1823
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "A",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2263
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2263
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "B",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2186
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2186
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "C",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2589
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2589
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "D",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2078
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2078
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "E",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2960
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2960
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "F",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2566
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2566
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "G",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3149
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3149
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "H",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3596
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3596
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "I",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1668
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1668
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "J",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2277
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2277
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "K",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3442
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3442
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "L",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2045
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2045
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "M",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4674
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4674
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "N",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4169
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4169
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "O",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2160
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2160
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "P",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2102
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2102
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "Q",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2736
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2736
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "R",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2547
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2547
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "S",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3174
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3174
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "T",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2572
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2572
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "U",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1633
+        },
+        "maxCoverage": 0.7311557788944724,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1633
+        },
+        "maxCoverage": 0.7311557788944724,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "V",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1453
+        },
+        "maxCoverage": 0.7053206002728514,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1453
+        },
+        "maxCoverage": 0.7053206002728514,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "W",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5930
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 5930
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "X",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3329
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3329
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "Y",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2897
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2897
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "Z",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3135
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3135
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "a",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2379
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2379
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "b",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2422
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2422
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "c",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1977
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1977
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "d",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2507
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2507
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "e",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2054
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2054
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "f",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2194
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2194
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "g",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2578
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2578
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "h",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2743
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2743
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "i",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 2,
+          "ticks": 5912
+        },
+        "maxCoverage": 0.9149316508065911,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 1,
+          "ticks": 6439
+        },
+        "maxCoverage": 0.8597925395257568,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "j",
+    "components": 2,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 1,
+          "ticks": 7146
+        },
+        "maxCoverage": 0.7860321477962696,
+        "surfacesReached": 2,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 5,
+          "ticks": 7834
+        },
+        "maxCoverage": 0.7959104726601764,
+        "surfacesReached": 2,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "k",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2723
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2723
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "l",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1871
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1871
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "m",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3662
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3662
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "n",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2447
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2447
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "o",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1682
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1682
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "p",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2227
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2227
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "q",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2317
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2317
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "r",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1800
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1800
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "s",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2448
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2448
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "t",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2128
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2128
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "u",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3078
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3078
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "v",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1132
+        },
+        "maxCoverage": 0.7001733102253033,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1132
+        },
+        "maxCoverage": 0.7642980935875217,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "w",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4606
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 4606
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "x",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2630
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2630
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "y",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3199
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3199
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "z",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2409
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2409
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "0",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1944
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 1944
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "1",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2397
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2397
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "2",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2813
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2813
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "3",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3319
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3319
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "4",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2284
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2284
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "5",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3336
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 3336
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "6",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2413
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2413
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "7",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2593
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2593
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "8",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2151
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2151
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "9",
+    "components": 1,
+    "modes": {
+      "normal": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2817
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": {
+          "seed": 0,
+          "ticks": 2817
+        },
+        "maxCoverage": 1,
+        "surfacesReached": 1,
+        "nonFinite": false
+      }
+    }
+  },
+  {
+    "letter": "※",
+    "components": 5,
+    "modes": {
+      "normal": {
+        "clear": null,
+        "maxCoverage": 0.7498888712586231,
+        "surfacesReached": 5,
+        "nonFinite": false
+      },
+      "boost": {
+        "clear": null,
+        "maxCoverage": 0.7211840742047783,
+        "surfacesReached": 5,
+        "nonFinite": false
+      }
+    }
+  }
+]

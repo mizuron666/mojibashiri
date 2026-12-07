@@ -1,0 +1,10 @@
+{
+  "name": "mojibashiri-ranking-local",
+  "private": true,
+  "scripts": {
+    "test": "node sync-replay.cjs --check && node ../supabase/build-bootstrap.mjs --check && node --test local.test.mjs ghost.test.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.1"
+  }
+}
