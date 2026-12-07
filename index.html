@@ -435,7 +435,6 @@ const RULES_VERSION = 'speed110-v2';
 const PHYSICS_VERSION = 'moji-physics-341-v1';
 const TICK_RATE = 240, STEP = 1/TICK_RATE, MAX_TICKS_PER_FRAME = 48;
 const RECORD_KEY = 'mojibashiri-competition-v1';
-const legacyRecords = dictionary(readStorage('moji033'));
 const savedRecords = dictionary(readStorage(RECORD_KEY));
 const recordBook = {best:dictionary(savedRecords.best), last:validSummary(savedRecords.last)?savedRecords.last:null,
   history:dictionary(savedRecords.history)};
@@ -880,27 +879,14 @@ function showRanking(from) {
   const current = records
     .filter(currentRules)
     .sort((a,b) => a.letter.localeCompare(b.letter) || a.mode.localeCompare(b.mode));
-  const old = Object.entries(legacyRecords)
-    .filter(([,value]) => Number.isFinite(value))
-    .sort(([a],[b]) => a.localeCompare(b))
-    .map(([key,value]) => {
-      const [character,mode] = key.split('|');
-      return character + ' / ' + label(mode) + '　' + value.toFixed(4);
-    });
-  const previousSpeed = records.filter(record=>!currentRules(record))
-    .sort((a,b)=>a.letter.localeCompare(b.letter) || a.mode.localeCompare(b.mode))
-    .map(record=>record.letter+' / '+label(record.mode)+'　'+record.clearTime.toFixed(4));
   const container=$('records');
   container.replaceChildren();
-  if(canReplay(recordBook.last)) {
+  if(canReplay(recordBook.last) && currentRules(recordBook.last)) {
     const last=recordBook.last;
     replayRow(container, '前回完走 '+last.letter+' / '+label(last.mode)+' '+last.clearTime.toFixed(4),last);
   }
-  replayRow(container,'現行条件');
   if(!current.length)replayRow(container,'記録なし');
   for(const record of current)replayRow(container,record.letter+' / '+label(record.mode)+'　'+record.clearTime.toFixed(4),record);
-  if(previousSpeed.length)replayRow(container,'旧競技条件（Ver.0.0.37〜0.0.41）\n'+previousSpeed.join('\n'));
-  if(old.length)replayRow(container,'旧記録（Ver.0.0.36以前）\n'+old.join('\n'));
   if (from === 'result') {
     $('worldFilter').elements.letter.value = letter;
     $('worldFilter').elements.mode.value = mode;
